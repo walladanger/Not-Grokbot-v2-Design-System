@@ -1,0 +1,5 @@
+/* Gallery page only. */
+@source "./page";
+@source "./src";
+html, body, #root { height: auto; }
+body { overflow: auto; }

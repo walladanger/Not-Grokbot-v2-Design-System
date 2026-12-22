@@ -1,0 +1,2904 @@
+{
+ "source_repository": "walladanger/not-grokbot",
+ "source_commit": "0d4a1d519b9f2fc9b1d928c0c46654340fee3872",
+ "web_addresses": [],
+ "left_out": [
+  {
+   "item": "Slack logo",
+   "source": "apps/web/src/connections/apps.tsx",
+   "in_use": true,
+   "reason": "Slack trademark; left out at the owner's request"
+  },
+  {
+   "item": "10 older versions of app.css, 1 of connect.html",
+   "source": "git history",
+   "in_use": false,
+   "reason": "Superseded; older app.css versions define nothing the current one lacks"
+  }
+ ],
+ "files": [
+  {
+   "path": "archive/LICENSE",
+   "source": "LICENSE",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 1069,
+   "sha256": "9be735ebc89836759db3da135fb402e9803bbb5448d0dd9b99254f7b59eb1b4f"
+  },
+  {
+   "path": "archive/README.md",
+   "source": "written for this repository",
+   "in_use": null,
+   "treatment": "new: preview or documentation",
+   "license": "",
+   "note": "",
+   "used_by": [],
+   "size": 704,
+   "sha256": "950a9e411f09a9a311a33d43f4e22212d75383376611201ddce758a5740f27c1"
+  },
+  {
+   "path": "archive/component-gallery/gallery.tsx",
+   "source": "packages/ui/src/gallery.tsx",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "The source repo's own component preview page",
+   "used_by": [],
+   "size": 38924,
+   "sha256": "625b8261163c16fc1d8b99b81e8e40f759bae11c419f47959b02f1a7e7b121e9"
+  },
+  {
+   "path": "archive/component-gallery/gallery/gallery.css",
+   "source": "packages/ui/src/gallery/gallery.css",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "The source repo's own component preview page",
+   "used_by": [],
+   "size": 40,
+   "sha256": "67c9c84cb81ff39ac310673fce63c9d290887a0efc7be23215e394828dbe16ff"
+  },
+  {
+   "path": "archive/component-gallery/gallery/gallery.html",
+   "source": "packages/ui/src/gallery/gallery.html",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "The source repo's own component preview page",
+   "used_by": [],
+   "size": 412,
+   "sha256": "8098c31addf52e15c413cd8bf256e4a34447b362bfa1e4ceb817c285ac004dad"
+  },
+  {
+   "path": "archive/component-gallery/scripts/build-gallery.ts",
+   "source": "packages/ui/scripts/build-gallery.ts",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "Builds the source repo's own preview page",
+   "used_by": [],
+   "size": 870,
+   "sha256": "54acd58c9bcfa94866010a1c312381180cd5da7c6c2da3b87f07dce75fff93e8"
+  },
+  {
+   "path": "archive/component-gallery/scripts/screenshot.ts",
+   "source": "packages/ui/scripts/screenshot.ts",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "Builds the source repo's own preview page",
+   "used_by": [],
+   "size": 3262,
+   "sha256": "782a5c96602bfd29fdd048d3b3ec4fcbf45139335aef80778b680c31ab1993d4"
+  },
+  {
+   "path": "archive/components/before-trimming/avatar/Avatar.tsx",
+   "source": "packages/ui/src/avatar/Avatar.tsx",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "Full file before unused parts were removed. Avatar.tsx holds the unused happy, surprised and sleepy expressions and the gaze option",
+   "used_by": [],
+   "size": 8154,
+   "sha256": "51c2965c941c6a664d923e1f42de47ed4967a15539906955c04d031bf11db7b3"
+  },
+  {
+   "path": "archive/components/before-trimming/avatar/palette.ts",
+   "source": "packages/ui/src/avatar/palette.ts",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "Full file before unused parts were removed. Avatar.tsx holds the unused happy, surprised and sleepy expressions and the gaze option",
+   "used_by": [],
+   "size": 3795,
+   "sha256": "ceb080d551fb6142c361616fb5aa0e13711e4f525604bc38f63c34418d1be425"
+  },
+  {
+   "path": "archive/components/before-trimming/index.ts",
+   "source": "packages/ui/src/index.ts",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "Full file before unused parts were removed. Avatar.tsx holds the unused happy, surprised and sleepy expressions and the gaze option",
+   "used_by": [],
+   "size": 2793,
+   "sha256": "55862fcace3c62ae082fddcd9318ff51109dd4bbd47221ee894c2abdf3adff77"
+  },
+  {
+   "path": "archive/components/before-trimming/primitives/chat.tsx",
+   "source": "packages/ui/src/primitives/chat.tsx",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "Full file before unused parts were removed. Avatar.tsx holds the unused happy, surprised and sleepy expressions and the gaze option",
+   "used_by": [],
+   "size": 9711,
+   "sha256": "dcac9487fe39415af662be24006924bad5a3ecc5f7d4056b420cd572ef505afb"
+  },
+  {
+   "path": "archive/components/unused-chat-components.tsx",
+   "source": "packages/ui/src/primitives/chat.tsx",
+   "in_use": false,
+   "treatment": "extracted, import lines added",
+   "license": "MIT (Leke Dobruna)",
+   "note": "BubbleGroup, groupPosition, TypingDots, CountBadge",
+   "used_by": [],
+   "size": 1957,
+   "sha256": "b2d2950b16f38dd23ab0da7eb6b4b0544e0216351012ce3f00997e154b77861f"
+  },
+  {
+   "path": "archive/icons/LICENSE",
+   "source": "npm lucide-react@1.57.0 LICENSE",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [],
+   "size": 3208,
+   "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57"
+  },
+  {
+   "path": "archive/icons/cloud-download.svg",
+   "source": "npm lucide-react@1.57.0 CloudDownload",
+   "in_use": false,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "Only used in the source repo's own component gallery",
+   "used_by": [
+    "packages/ui/src/gallery.tsx"
+   ],
+   "size": 327,
+   "sha256": "8f467c4ca37ffb5a3bff26fac2393435cc43d00026d4c32c5652ca21975a89bd"
+  },
+  {
+   "path": "archive/icons/messages-square.svg",
+   "source": "npm lucide-react@1.57.0 MessagesSquare",
+   "in_use": false,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "Used by an earlier version, since removed",
+   "used_by": [],
+   "size": 441,
+   "sha256": "8eeae7cfeb80fe28d95606a6cd9d39644461efc3ec958b32371fb9d57ef198c4"
+  },
+  {
+   "path": "archive/images/screenshots/chat-dark.webp",
+   "source": "docs/images/chat-dark.webp",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "README screenshot with made-up demo data. Shows a look modelled on Grok Bot",
+   "used_by": [
+    "README.md"
+   ],
+   "size": 165980,
+   "sha256": "0a426efdb7a3b6efccf5304fb7790e965797e54c50fd4e6fc0e93e5b54e43498"
+  },
+  {
+   "path": "archive/images/screenshots/chat-light.webp",
+   "source": "docs/images/chat-light.webp",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "README screenshot with made-up demo data. Shows a look modelled on Grok Bot",
+   "used_by": [
+    "README.md"
+   ],
+   "size": 165600,
+   "sha256": "41971b5027ac9087b3c100b7b9c5a5f9732ca47e1da5cbabf73b792bb62a6763"
+  },
+  {
+   "path": "archive/images/screenshots/computer.webp",
+   "source": "docs/images/computer.webp",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "README screenshot with made-up demo data. Shows a look modelled on Grok Bot",
+   "used_by": [
+    "README.md"
+   ],
+   "size": 37834,
+   "sha256": "07bfe352f441153a32910757e75ef84d6fdc22bf55bc163f353798ead2506e4f"
+  },
+  {
+   "path": "archive/images/screenshots/group.webp",
+   "source": "docs/images/group.webp",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "README screenshot with made-up demo data. Shows a look modelled on Grok Bot",
+   "used_by": [
+    "README.md"
+   ],
+   "size": 118614,
+   "sha256": "5882d229fd183e031c1a9a38737daa8511e59982f5ab07c99d019bcca4cbfd63"
+  },
+  {
+   "path": "archive/images/screenshots/harnesses.webp",
+   "source": "docs/images/harnesses.webp",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "README screenshot with made-up demo data. Shows a look modelled on Grok Bot",
+   "used_by": [
+    "README.md"
+   ],
+   "size": 108120,
+   "sha256": "57b2be4ef56cca98eb7ea6d783b7d2a6dbdb8fbe94a95665facf2fea20ed97db"
+  },
+  {
+   "path": "archive/images/screenshots/phone.webp",
+   "source": "docs/images/phone.webp",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "README screenshot with made-up demo data. Shows a look modelled on Grok Bot",
+   "used_by": [
+    "README.md"
+   ],
+   "size": 125492,
+   "sha256": "9ee1197407ebdf7a0cd0978c7b6ff8fe984e5952d7b9192a94806780e242c607"
+  },
+  {
+   "path": "archive/index.html",
+   "source": "written for this repository",
+   "in_use": null,
+   "treatment": "built preview",
+   "license": "see THIRD-PARTY-NOTICES.md",
+   "note": "",
+   "used_by": [],
+   "size": 1823858,
+   "sha256": "843260a6e3ba2b657962d3825d236dfa6bbcde34a6406f020a644c9958075cda"
+  },
+  {
+   "path": "archive/preview/build.ts",
+   "source": "written for this repository",
+   "in_use": null,
+   "treatment": "new: preview or documentation",
+   "license": "",
+   "note": "",
+   "used_by": [],
+   "size": 1288,
+   "sha256": "0d715345ad8cb20e83f4fb33b0d6b7a7e2da683b12d2c36edce8220aea03ced6"
+  },
+  {
+   "path": "archive/preview/data.json",
+   "source": "written for this repository",
+   "in_use": null,
+   "treatment": "new: preview or documentation",
+   "license": "",
+   "note": "",
+   "used_by": [],
+   "size": 2180,
+   "sha256": "4902e6beda7caee3ac5e3973a23c74b74357d71ba87665e9127c3a6988d4f5dd"
+  },
+  {
+   "path": "archive/preview/gallery.css",
+   "source": "written for this repository",
+   "in_use": null,
+   "treatment": "new: preview or documentation",
+   "license": "",
+   "note": "",
+   "used_by": [],
+   "size": 121,
+   "sha256": "bf181158b4547010d29d095b48738b9a11f3627682c93102ffd2e79245b43327"
+  },
+  {
+   "path": "archive/preview/gallery.tsx",
+   "source": "written for this repository",
+   "in_use": null,
+   "treatment": "new: preview or documentation",
+   "license": "",
+   "note": "",
+   "used_by": [],
+   "size": 5257,
+   "sha256": "cc97a01d173de4a56ed1853918472fbc4d31f71a4ef08f6af99f09e2d3b18872"
+  },
+  {
+   "path": "archive/tokens/generator/gen-theme.ts",
+   "source": "packages/ui/scripts/gen-theme.ts",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "Color, size and motion values are described in the source as measured from Grok Bot 0.70.2. Build tool that writes tokens.css",
+   "used_by": [],
+   "size": 14163,
+   "sha256": "efae3654abee62f18b75c0310ff732e9e36e0aac1f5473b4c8b1e3428d4fb62b"
+  },
+  {
+   "path": "archive/tokens/generator/sand-values.ts",
+   "source": "packages/ui/scripts/sand-values.ts",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "Color, size and motion values are described in the source as measured from Grok Bot 0.70.2. Build tool that writes tokens.css",
+   "used_by": [],
+   "size": 11751,
+   "sha256": "cebc292fea0489a5a00236d615d36ce1c17b1ec8894e04c6551de596826023a5"
+  },
+  {
+   "path": "archive/tokens/tokens.original.css",
+   "source": "packages/ui/src/tokens.css",
+   "in_use": false,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "Color, size and motion values are described in the source as measured from Grok Bot 0.70.2. Full file before trimming",
+   "used_by": [],
+   "size": 24132,
+   "sha256": "02420c8dbc06f9e01ed4ec1a6a75fb22ed00bb2ba9d7a979b7abe5c4fa7aa123"
+  },
+  {
+   "path": "archive/tokens/unused-tokens.css",
+   "source": "packages/ui/src/tokens.css",
+   "in_use": false,
+   "treatment": "extracted, lines unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "Color, size and motion values are described in the source as measured from Grok Bot 0.70.2",
+   "used_by": [],
+   "size": 3510,
+   "sha256": "df234e10a666c0c483b6816c8933a2eaf68c46ed61d77c0a0010a33989eeb038"
+  },
+  {
+   "path": "design-system/LICENSE",
+   "source": "LICENSE",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 1069,
+   "sha256": "9be735ebc89836759db3da135fb402e9803bbb5448d0dd9b99254f7b59eb1b4f"
+  },
+  {
+   "path": "design-system/README.md",
+   "source": "written for this repository",
+   "in_use": null,
+   "treatment": "new: preview or documentation",
+   "license": "",
+   "note": "",
+   "used_by": [],
+   "size": 1435,
+   "sha256": "81e0051f4216eed2d26fe83162d608aa33178a087a5748a2d98dd4e795005409"
+  },
+  {
+   "path": "design-system/THIRD-PARTY-NOTICES.md",
+   "source": "written for this repository",
+   "in_use": null,
+   "treatment": "new: preview or documentation",
+   "license": "",
+   "note": "",
+   "used_by": [],
+   "size": 646,
+   "sha256": "aaa9d8bd306c621e3e2e8337fa68486c1f47cb70d2bc7d8f99a339cc95626100"
+  },
+  {
+   "path": "design-system/app/app.css",
+   "source": "apps/web/src/app/app.css",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 13900,
+   "sha256": "761a39d62f9b427dfde18ca4cbdef2fe9a1efba27787fcc0ca6bfc891e237e5f"
+  },
+  {
+   "path": "design-system/app/layout.ts",
+   "source": "apps/web/src/app/layout.ts",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 3845,
+   "sha256": "2e00ecd7cb415eb6560289155c13799853fd659e14613289e103c05159be6755"
+  },
+  {
+   "path": "design-system/assets/app-icons/apple-touch-icon.png",
+   "source": "apps/web/public/apple-touch-icon.png",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [
+    "apps/web/index.html"
+   ],
+   "size": 2679,
+   "sha256": "ddbfd78aa7880a6d1161452240d0b7a9fad4a17b858ee609890ea5e6677645b8"
+  },
+  {
+   "path": "design-system/assets/app-icons/icon.icns",
+   "source": "apps/desktop/assets/icon.icns",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [
+    "apps/server/src/desktop.ts"
+   ],
+   "size": 61182,
+   "sha256": "00f2afbee675b4de92c0cedff09a306b17e6efff0974d6479f86db9c162b250e"
+  },
+  {
+   "path": "design-system/assets/app-icons/icon.png",
+   "source": "apps/desktop/assets/icon.png",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "apps/mobile/assets/icon.png is an identical file, kept once",
+   "used_by": [
+    "apps/desktop/src/main.ts",
+    "apps/desktop/src/connect.html",
+    "apps/mobile/app.json",
+    "apps/mobile/app/connect.tsx"
+   ],
+   "size": 33665,
+   "sha256": "07ae61d493d79244d1a835abcb01b93f0f77296a9f791ac18472a9f716cfbb82"
+  },
+  {
+   "path": "design-system/assets/app-icons/icon.svg",
+   "source": "apps/web/public/icon.svg",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [
+    "apps/web/index.html"
+   ],
+   "size": 2140,
+   "sha256": "3a87e67e9f4e3a11eb13cdb97dffd10055fd92a6288cf7c24e050ee50308497c"
+  },
+  {
+   "path": "design-system/assets/app-icons/manifest.webmanifest",
+   "source": "apps/web/public/manifest.webmanifest",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [
+    "apps/web/index.html"
+   ],
+   "size": 27926,
+   "sha256": "556e5ae26fc8f020023a5cfda171d29094e843da9ce8223b6a6b8c438f6e8e67"
+  },
+  {
+   "path": "design-system/assets/app-icons/tray.png",
+   "source": "apps/desktop/assets/tray.png",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [
+    "apps/desktop/src/main.ts"
+   ],
+   "size": 879,
+   "sha256": "66aee5e77f57dfb7c2ad75447f4bd9d91c41d991d586b761ad2efe3beb247762"
+  },
+  {
+   "path": "design-system/assets/app-icons/tray@2x.png",
+   "source": "apps/desktop/assets/tray@2x.png",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [
+    "apps/desktop/src/main.ts"
+   ],
+   "size": 1478,
+   "sha256": "bed3120e39ecfdcbb13d9e70e3e8b73449fc670a847b12679ede20d51694a851"
+  },
+  {
+   "path": "design-system/assets/app-icons/web-app-192.png",
+   "source": "apps/web/public/manifest.webmanifest",
+   "in_use": true,
+   "treatment": "extracted from embedded data, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "192x192, any",
+   "used_by": [],
+   "size": 3002,
+   "sha256": "fabadf6b26f52679bfb1fd757768a1884ad960f98c3496ce1bfdcd7b70ebd552"
+  },
+  {
+   "path": "design-system/assets/app-icons/web-app-512.png",
+   "source": "apps/web/public/manifest.webmanifest",
+   "in_use": true,
+   "treatment": "extracted from embedded data, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "512x512, any. The maskable icon is an identical image",
+   "used_by": [],
+   "size": 8719,
+   "sha256": "d815e2b00f2d2959092efd9827b0727dcd34ac22b8dd6f6cf30ba06c44df75c0"
+  },
+  {
+   "path": "design-system/assets/avatars/blob.svg",
+   "source": "packages/ui/src/avatar/shapes.ts; Avatar.tsx",
+   "in_use": true,
+   "treatment": "exported from the avatar component in its blue (light theme)",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 2038,
+   "sha256": "9437287c78119c9b3e0b91e651e59092e925e3edae71168c2a0a4f9af5e6e995"
+  },
+  {
+   "path": "design-system/assets/avatars/cloud.svg",
+   "source": "packages/ui/src/avatar/shapes.ts; Avatar.tsx",
+   "in_use": true,
+   "treatment": "exported from the avatar component in its blue (light theme)",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 4562,
+   "sha256": "cdc96d7fab8e5800b416e0d146122d58c0170ceef2fb1bfea3df7121681103ef"
+  },
+  {
+   "path": "design-system/assets/avatars/clover.svg",
+   "source": "packages/ui/src/avatar/shapes.ts; Avatar.tsx",
+   "in_use": true,
+   "treatment": "exported from the avatar component in its blue (light theme)",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 4501,
+   "sha256": "89ca93d1b6757e0e5934f8d3d5ca4beeaed1efd81a5d0b4b0af5a736c4c8bf30"
+  },
+  {
+   "path": "design-system/assets/avatars/flower.svg",
+   "source": "packages/ui/src/avatar/shapes.ts; Avatar.tsx",
+   "in_use": true,
+   "treatment": "exported from the avatar component in its blue (light theme)",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 4546,
+   "sha256": "d5fef52ca2ea5f8f06f29c064d328e02be438696ac1530cf474a300aa4b9ac47"
+  },
+  {
+   "path": "design-system/assets/avatars/heart.svg",
+   "source": "packages/ui/src/avatar/shapes.ts; Avatar.tsx",
+   "in_use": true,
+   "treatment": "exported from the avatar component in its blue (light theme)",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 2903,
+   "sha256": "9888b8ab06d97c09eaa421e4e54d323c78d1c29f38f069afd4df5eb1c7a51afa"
+  },
+  {
+   "path": "design-system/assets/avatars/hex.svg",
+   "source": "packages/ui/src/avatar/shapes.ts; Avatar.tsx",
+   "in_use": true,
+   "treatment": "exported from the avatar component in its blue (light theme)",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 648,
+   "sha256": "626ee43e6501fd660c4e5d424632b0b8ed316ea669746fea0656802462627529"
+  },
+  {
+   "path": "design-system/assets/avatars/house.svg",
+   "source": "packages/ui/src/avatar/shapes.ts; Avatar.tsx",
+   "in_use": true,
+   "treatment": "exported from the avatar component in its blue (light theme)",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 579,
+   "sha256": "433757b55000204ba1da9a268e00ddeaf5bf9c94a130c492dd1cab48dec95fed"
+  },
+  {
+   "path": "design-system/assets/avatars/sparkle.svg",
+   "source": "packages/ui/src/avatar/shapes.ts; Avatar.tsx",
+   "in_use": true,
+   "treatment": "exported from the avatar component in its blue (light theme)",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 3757,
+   "sha256": "9c48d8511d83cf169f048cc41349181d423a706b53367c5a51f0d2c13db7ff84"
+  },
+  {
+   "path": "design-system/assets/avatars/square.svg",
+   "source": "packages/ui/src/avatar/shapes.ts; Avatar.tsx",
+   "in_use": true,
+   "treatment": "exported from the avatar component in its blue (light theme)",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 2634,
+   "sha256": "a0cfbf6c4ebc2ab017f0bf7e4a192cbbb6e4a6b19fe3de580285cb02d98e9983"
+  },
+  {
+   "path": "design-system/assets/avatars/star.svg",
+   "source": "packages/ui/src/avatar/shapes.ts; Avatar.tsx",
+   "in_use": true,
+   "treatment": "exported from the avatar component in its blue (light theme)",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 3859,
+   "sha256": "cd06be7cc8a522a5a8d544c7de08eed23d88c7ddecf792c3069e187c328656b1"
+  },
+  {
+   "path": "design-system/assets/avatars/tablet.svg",
+   "source": "packages/ui/src/avatar/shapes.ts; Avatar.tsx",
+   "in_use": true,
+   "treatment": "exported from the avatar component in its blue (light theme)",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 2620,
+   "sha256": "8f553be46bb5af86ef2d7006df6f879cc17a4baba8d824e0958246e154254926"
+  },
+  {
+   "path": "design-system/assets/avatars/teardrop.svg",
+   "source": "packages/ui/src/avatar/shapes.ts; Avatar.tsx",
+   "in_use": true,
+   "treatment": "exported from the avatar component in its blue (light theme)",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 2894,
+   "sha256": "4e1777e316c456cb941f43a9bb9148ebe7fad758136a22ccaf7c858d1ae07718"
+  },
+  {
+   "path": "design-system/assets/avatars/wedge.svg",
+   "source": "packages/ui/src/avatar/shapes.ts; Avatar.tsx",
+   "in_use": true,
+   "treatment": "exported from the avatar component in its blue (light theme)",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 524,
+   "sha256": "939efa45de01a143339796997ec7829274037832d21e31df3ceb6c9e442046ac"
+  },
+  {
+   "path": "design-system/assets/fonts/geist-mono/LICENSE",
+   "source": "npm @fontsource-variable/geist-mono@5.3.0 LICENSE",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "SIL OFL 1.1",
+   "note": "",
+   "used_by": [],
+   "size": 4498,
+   "sha256": "cc815ed4fc045f0e991abb10395b7932bd028c6a067deb13316d6002105074e6"
+  },
+  {
+   "path": "design-system/assets/fonts/geist-mono/files/geist-mono-cyrillic-ext-wght-normal.woff2",
+   "source": "npm @fontsource-variable/geist-mono@5.3.0 files/geist-mono-cyrillic-ext-wght-normal.woff2",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "SIL OFL 1.1",
+   "note": "",
+   "used_by": [
+    "packages/ui/src/styles.css"
+   ],
+   "size": 6176,
+   "sha256": "cd8800999070b729e1cc0bf7a48da6c3ac096a044251171b9a7574b56d96d4b4"
+  },
+  {
+   "path": "design-system/assets/fonts/geist-mono/files/geist-mono-cyrillic-wght-normal.woff2",
+   "source": "npm @fontsource-variable/geist-mono@5.3.0 files/geist-mono-cyrillic-wght-normal.woff2",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "SIL OFL 1.1",
+   "note": "",
+   "used_by": [
+    "packages/ui/src/styles.css"
+   ],
+   "size": 12940,
+   "sha256": "4866787fc952dbdbd591d6923d67bc21c2d894b93f34ab69d0cdf25d47bfb2df"
+  },
+  {
+   "path": "design-system/assets/fonts/geist-mono/files/geist-mono-latin-ext-wght-normal.woff2",
+   "source": "npm @fontsource-variable/geist-mono@5.3.0 files/geist-mono-latin-ext-wght-normal.woff2",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "SIL OFL 1.1",
+   "note": "",
+   "used_by": [
+    "packages/ui/src/styles.css"
+   ],
+   "size": 14696,
+   "sha256": "1a189eb997c3e2ece68373e387afaec9e8617424186c4b1ab3cff7c54ba6223b"
+  },
+  {
+   "path": "design-system/assets/fonts/geist-mono/files/geist-mono-latin-wght-normal.woff2",
+   "source": "npm @fontsource-variable/geist-mono@5.3.0 files/geist-mono-latin-wght-normal.woff2",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "SIL OFL 1.1",
+   "note": "",
+   "used_by": [
+    "packages/ui/src/styles.css"
+   ],
+   "size": 23128,
+   "sha256": "684ad5b531f81d43c1e8c7038262d5db7cdc1f68006e04d6c7769efa8d33c8cc"
+  },
+  {
+   "path": "design-system/assets/fonts/geist-mono/files/geist-mono-symbols2-wght-normal.woff2",
+   "source": "npm @fontsource-variable/geist-mono@5.3.0 files/geist-mono-symbols2-wght-normal.woff2",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "SIL OFL 1.1",
+   "note": "",
+   "used_by": [
+    "packages/ui/src/styles.css"
+   ],
+   "size": 5812,
+   "sha256": "5bb66d8319ba1602bb2eb67dce8d79c2b4687be8ce183a0574433e949b3c60ad"
+  },
+  {
+   "path": "design-system/assets/fonts/geist-mono/files/geist-mono-vietnamese-wght-normal.woff2",
+   "source": "npm @fontsource-variable/geist-mono@5.3.0 files/geist-mono-vietnamese-wght-normal.woff2",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "SIL OFL 1.1",
+   "note": "",
+   "used_by": [
+    "packages/ui/src/styles.css"
+   ],
+   "size": 7696,
+   "sha256": "d39b60889a94a527a7f73c7988a2d6efb6c081614aef683b0b386c02d74c2175"
+  },
+  {
+   "path": "design-system/assets/fonts/geist-mono/index.css",
+   "source": "npm @fontsource-variable/geist-mono@5.3.0 index.css",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "SIL OFL 1.1",
+   "note": "",
+   "used_by": [
+    "packages/ui/src/styles.css"
+   ],
+   "size": 2235,
+   "sha256": "bdae3b9d0a316181ab042c8f6c94f63a7510ea9160740d45deccd253015d1e65"
+  },
+  {
+   "path": "design-system/assets/fonts/inter/LICENSE",
+   "source": "npm @fontsource-variable/inter@5.3.0 LICENSE",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "SIL OFL 1.1",
+   "note": "",
+   "used_by": [],
+   "size": 4477,
+   "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345"
+  },
+  {
+   "path": "design-system/assets/fonts/inter/files/inter-cyrillic-ext-opsz-normal.woff2",
+   "source": "npm @fontsource-variable/inter@5.3.0 files/inter-cyrillic-ext-opsz-normal.woff2",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "SIL OFL 1.1",
+   "note": "",
+   "used_by": [
+    "packages/ui/src/styles.css"
+   ],
+   "size": 41520,
+   "sha256": "e3a8d2d7497a325b85c2e0c9d931ba1741415d23d1f828ebc5ce8c116dab44e8"
+  },
+  {
+   "path": "design-system/assets/fonts/inter/files/inter-cyrillic-opsz-normal.woff2",
+   "source": "npm @fontsource-variable/inter@5.3.0 files/inter-cyrillic-opsz-normal.woff2",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "SIL OFL 1.1",
+   "note": "",
+   "used_by": [
+    "packages/ui/src/styles.css"
+   ],
+   "size": 29636,
+   "sha256": "e1dea13a93c69f52837e370541ffe132508352666e9288ab910f2c422f4b9b50"
+  },
+  {
+   "path": "design-system/assets/fonts/inter/files/inter-greek-ext-opsz-normal.woff2",
+   "source": "npm @fontsource-variable/inter@5.3.0 files/inter-greek-ext-opsz-normal.woff2",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "SIL OFL 1.1",
+   "note": "",
+   "used_by": [
+    "packages/ui/src/styles.css"
+   ],
+   "size": 17376,
+   "sha256": "e0f32d9ee75a83f4031e1a7bc8926f962278e282d3535be7d8dbeb3bd62914b5"
+  },
+  {
+   "path": "design-system/assets/fonts/inter/files/inter-greek-opsz-normal.woff2",
+   "source": "npm @fontsource-variable/inter@5.3.0 files/inter-greek-opsz-normal.woff2",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "SIL OFL 1.1",
+   "note": "",
+   "used_by": [
+    "packages/ui/src/styles.css"
+   ],
+   "size": 30200,
+   "sha256": "93c5ac80e25cda1cf289206c724027eeb187c9d398106f0079a912cbe80616ce"
+  },
+  {
+   "path": "design-system/assets/fonts/inter/files/inter-latin-ext-opsz-normal.woff2",
+   "source": "npm @fontsource-variable/inter@5.3.0 files/inter-latin-ext-opsz-normal.woff2",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "SIL OFL 1.1",
+   "note": "",
+   "used_by": [
+    "packages/ui/src/styles.css"
+   ],
+   "size": 133336,
+   "sha256": "5e6d4fe9d9f4bff8b2a2469d25ab19576bb85331e22c6ed51398e16f95d56a9c"
+  },
+  {
+   "path": "design-system/assets/fonts/inter/files/inter-latin-opsz-normal.woff2",
+   "source": "npm @fontsource-variable/inter@5.3.0 files/inter-latin-opsz-normal.woff2",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "SIL OFL 1.1",
+   "note": "",
+   "used_by": [
+    "packages/ui/src/styles.css"
+   ],
+   "size": 72920,
+   "sha256": "2c295d99e26dcf357d4d01bcf270fd6924b600c9a13dd8c363ef114f4c6976fa"
+  },
+  {
+   "path": "design-system/assets/fonts/inter/files/inter-vietnamese-opsz-normal.woff2",
+   "source": "npm @fontsource-variable/inter@5.3.0 files/inter-vietnamese-opsz-normal.woff2",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "SIL OFL 1.1",
+   "note": "",
+   "used_by": [
+    "packages/ui/src/styles.css"
+   ],
+   "size": 15268,
+   "sha256": "935ab355938e6cd9b5fa39f2c3250ee16f3b08807c65dc4162356b50dbc8c7a2"
+  },
+  {
+   "path": "design-system/assets/fonts/inter/opsz.css",
+   "source": "npm @fontsource-variable/inter@5.3.0 opsz.css",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "SIL OFL 1.1",
+   "note": "",
+   "used_by": [
+    "packages/ui/src/styles.css"
+   ],
+   "size": 2414,
+   "sha256": "b18a8ac2834206f36bf07f710df6f8bba30164ae242bfa290d1221e939dfb6c5"
+  },
+  {
+   "path": "design-system/assets/icons/LICENSE",
+   "source": "npm lucide-react@1.57.0 LICENSE",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [],
+   "size": 3208,
+   "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57"
+  },
+  {
+   "path": "design-system/assets/icons/archive.svg",
+   "source": "npm lucide-react@1.57.0 Archive",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Events.tsx",
+    "apps/web/src/details/SessionSection.tsx"
+   ],
+   "size": 326,
+   "sha256": "840335c3c18d87cf7b0ea0323c470b1569d8a7a798059e6bcc6cc6d6dff5c2fa"
+  },
+  {
+   "path": "design-system/assets/icons/arrow-down.svg",
+   "source": "npm lucide-react@1.57.0 ArrowDown",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/ChatView.tsx"
+   ],
+   "size": 246,
+   "sha256": "98139edd65cff29d13d678536d133fbade4feacc7a794e183cd383f7fe80636e"
+  },
+  {
+   "path": "design-system/assets/icons/arrow-left-right.svg",
+   "source": "npm lucide-react@1.57.0 ArrowLeftRight",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/ExchangeDialog.tsx"
+   ],
+   "size": 301,
+   "sha256": "039d14e028a05e242c0db527b9f15fcb5880eb4578400e02b527148c1aa9dad6"
+  },
+  {
+   "path": "design-system/assets/icons/arrow-right.svg",
+   "source": "npm lucide-react@1.57.0 ArrowRight",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/onboarding/Onboarding.tsx"
+   ],
+   "size": 245,
+   "sha256": "8e41a5b1cc42c818b27fb84179e72544c616d76ee8b3f64aef3a962424788a36"
+  },
+  {
+   "path": "design-system/assets/icons/arrow-up-right.svg",
+   "source": "npm lucide-react@1.57.0 ArrowUpRight",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/details/SkillDialogs.tsx"
+   ],
+   "size": 244,
+   "sha256": "886b2ae8029691102cfe696e2a43bf9c8107b76bc1f14981e7b564c6795bc3e9"
+  },
+  {
+   "path": "design-system/assets/icons/arrow-up.svg",
+   "source": "npm lucide-react@1.57.0 ArrowUp",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Composer.tsx"
+   ],
+   "size": 245,
+   "sha256": "f2e1bd72eb6318860eb58296e08c90b40eae30f5f605bb99424d7394a4783cb8"
+  },
+  {
+   "path": "design-system/assets/icons/asterisk.svg",
+   "source": "npm lucide-react@1.57.0 Asterisk",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/details/kit.tsx"
+   ],
+   "size": 292,
+   "sha256": "5d49e5402d5f1ead9a049662dd452c91c255a07840a044208f98e0a07fc78837"
+  },
+  {
+   "path": "design-system/assets/icons/audio-lines.svg",
+   "source": "npm lucide-react@1.57.0 AudioLines",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Composer.tsx",
+    "apps/web/src/voice/VoiceChatLine.tsx"
+   ],
+   "size": 341,
+   "sha256": "8f580a2e9526befa10f69753b6df6472bd70ce973ceb08821262b468c1b58bc4"
+  },
+  {
+   "path": "design-system/assets/icons/ban.svg",
+   "source": "npm lucide-react@1.57.0 Ban",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Events.tsx",
+    "apps/web/src/details/TasksTab.tsx"
+   ],
+   "size": 271,
+   "sha256": "c012b0272a014b4f2c7bf39fd4464b027a62166a1091c74af44188717cb27fef"
+  },
+  {
+   "path": "design-system/assets/icons/bell-ring.svg",
+   "source": "npm lucide-react@1.57.0 BellRing",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/connections/apps.tsx"
+   ],
+   "size": 457,
+   "sha256": "530864872d1dfad9c33f4f3909b3be450bb0eeb6f0149c3cc255aa65a944a844"
+  },
+  {
+   "path": "design-system/assets/icons/bell.svg",
+   "source": "npm lucide-react@1.57.0 Bell",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/connections/apps.tsx"
+   ],
+   "size": 377,
+   "sha256": "133f795b3f200a118198916029c5f24376e0be47c38d8ffcefee7445a1cfd451"
+  },
+  {
+   "path": "design-system/assets/icons/blocks.svg",
+   "source": "npm lucide-react@1.57.0 Blocks",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/palette/SearchPalette.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 351,
+   "sha256": "02d27022b4ffb7174aecb12712bc67b61a338d96717af646d597b854adc0d0bd"
+  },
+  {
+   "path": "design-system/assets/icons/book-marked.svg",
+   "source": "npm lucide-react@1.57.0 BookMarked",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Events.tsx"
+   ],
+   "size": 394,
+   "sha256": "678242e192e992a3d9a81a58c37290cd3a6b1ff095ad669db942b4b638a30a42"
+  },
+  {
+   "path": "design-system/assets/icons/book-open.svg",
+   "source": "npm lucide-react@1.57.0 BookOpen",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/details/MemorySection.tsx"
+   ],
+   "size": 371,
+   "sha256": "51c5a36b362784f7acf0282b057dd31242e6b08571285c9e5449f1a37a6c14c7"
+  },
+  {
+   "path": "design-system/assets/icons/braces.svg",
+   "source": "npm lucide-react@1.57.0 Braces",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/details/kit.tsx"
+   ],
+   "size": 364,
+   "sha256": "37fd7389d25ea4802e8bee1f9406265c5bd3f3d5e86048e83346eb5692a38f01"
+  },
+  {
+   "path": "design-system/assets/icons/brain.svg",
+   "source": "npm lucide-react@1.57.0 Brain",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Events.tsx",
+    "apps/web/src/chat/Steps.tsx"
+   ],
+   "size": 597,
+   "sha256": "9a92da3065b71397225d6f0137248bf4b9044fcf7b72471902c9c054638b8cdb"
+  },
+  {
+   "path": "design-system/assets/icons/calendar.svg",
+   "source": "npm lucide-react@1.57.0 Calendar",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/search/SearchView.tsx"
+   ],
+   "size": 317,
+   "sha256": "87a00527fa440d9c60c84d9fe5afa25b42a37b274678e2519da6bb6331cb054b"
+  },
+  {
+   "path": "design-system/assets/icons/camera.svg",
+   "source": "npm lucide-react@1.57.0 Camera",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/quick/QuickSend.tsx"
+   ],
+   "size": 423,
+   "sha256": "2306dc7e81640ee3c5b31a56b8f15840610191f81cdcebda279c565a735ee196"
+  },
+  {
+   "path": "design-system/assets/icons/chart-no-axes-column.svg",
+   "source": "npm lucide-react@1.57.0 ChartNoAxesColumn",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/palette/SearchPalette.tsx",
+    "apps/web/src/settings/SettingsDialog.tsx"
+   ],
+   "size": 266,
+   "sha256": "5a28a46e9a9d8e1df19bcf2dd3e98801d17267ef95257920bf875fcbae30e087"
+  },
+  {
+   "path": "design-system/assets/icons/check.svg",
+   "source": "npm lucide-react@1.57.0 Check",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/cards/Cards.tsx",
+    "apps/web/src/cards/UiBlocks.tsx",
+    "apps/web/src/connections/ConnectAppsDialog.tsx",
+    "apps/web/src/details/SkillDialogs.tsx",
+    "apps/web/src/details/kit.tsx",
+    "apps/web/src/dialogs/NewGroupForm.tsx",
+    "apps/web/src/quick/QuickSend.tsx",
+    "apps/web/src/search/SearchView.tsx",
+    "apps/web/src/settings/ComputersPage.tsx",
+    "apps/web/src/voice/VoicePicker.tsx",
+    "packages/ui/src/primitives/overlay.tsx"
+   ],
+   "size": 221,
+   "sha256": "4020b3830fbfa9ccc1486627e983ed88b15df1f445d276c6745b4d9a07b8b7ba"
+  },
+  {
+   "path": "design-system/assets/icons/chevron-down.svg",
+   "source": "npm lucide-react@1.57.0 ChevronDown",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/cards/UiCard.tsx",
+    "apps/web/src/chat/FindBar.tsx",
+    "apps/web/src/chat/Steps.tsx",
+    "apps/web/src/details/BrainSection.tsx",
+    "apps/web/src/quick/QuickSend.tsx",
+    "apps/web/src/search/SearchView.tsx",
+    "apps/web/src/settings/ComputersPage.tsx",
+    "apps/web/src/settings/HarnessesPage.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx",
+    "packages/ui/src/primitives/overlay.tsx"
+   ],
+   "size": 218,
+   "sha256": "3ac6de1f1266bbdd1ac6c3323f79455eff9c033ed230f878a489a0cff3c3c2bd"
+  },
+  {
+   "path": "design-system/assets/icons/chevron-left.svg",
+   "source": "npm lucide-react@1.57.0 ChevronLeft",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Attachments.tsx",
+    "apps/web/src/chat/ChatView.tsx",
+    "apps/web/src/chat/NewChat.tsx",
+    "apps/web/src/connections/ConnectAppsDialog.tsx",
+    "apps/web/src/details/DetailsPane.tsx",
+    "apps/web/src/details/SkillDialogs.tsx",
+    "apps/web/src/search/SearchView.tsx",
+    "apps/web/src/settings/SettingsDialog.tsx"
+   ],
+   "size": 220,
+   "sha256": "3d9877c3820be73d39250fe842012f33a6f80183a07a842ee9601dc0fe1ae150"
+  },
+  {
+   "path": "design-system/assets/icons/chevron-right.svg",
+   "source": "npm lucide-react@1.57.0 ChevronRight",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Attachments.tsx",
+    "apps/web/src/chat/Steps.tsx",
+    "apps/web/src/connections/ConnectAppsDialog.tsx",
+    "apps/web/src/details/MemorySection.tsx",
+    "apps/web/src/details/RoutinesSection.tsx",
+    "apps/web/src/details/SkillDialogs.tsx",
+    "apps/web/src/settings/SettingsDialog.tsx",
+    "apps/web/src/settings/SkillsPage.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx",
+    "packages/ui/src/primitives/card.tsx"
+   ],
+   "size": 219,
+   "sha256": "a0e790613f23c896e1a305758f73aedeeb4bbd34338dd3c29084f9bd6691b10d"
+  },
+  {
+   "path": "design-system/assets/icons/chevron-up.svg",
+   "source": "npm lucide-react@1.57.0 ChevronUp",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/FindBar.tsx"
+   ],
+   "size": 220,
+   "sha256": "fd761610f28b6b42158e1ed0d0c1050ccb6fc507ae00fa11dee1816795ee6250"
+  },
+  {
+   "path": "design-system/assets/icons/circle-alert.svg",
+   "source": "npm lucide-react@1.57.0 CircleAlert",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/cards/UiBlocks.tsx",
+    "apps/web/src/chat/Events.tsx",
+    "apps/web/src/details/RoutinesSection.tsx"
+   ],
+   "size": 320,
+   "sha256": "75469879105bd4c3ed5032dd0dc252237e8897db8caec3bb557802f6f025f5a3"
+  },
+  {
+   "path": "design-system/assets/icons/circle-check.svg",
+   "source": "npm lucide-react@1.57.0 CircleCheck",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/details/RoutinesSection.tsx",
+    "apps/web/src/details/TasksTab.tsx"
+   ],
+   "size": 264,
+   "sha256": "931765ccc8a6af7b10c93be487cd7aeb3fc8d8b01c143306be721a90d3fb0463"
+  },
+  {
+   "path": "design-system/assets/icons/circle-x.svg",
+   "source": "npm lucide-react@1.57.0 CircleX",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Steps.tsx",
+    "apps/web/src/details/TasksTab.tsx"
+   ],
+   "size": 281,
+   "sha256": "be39c468ecfdbc322529fb1717e1966eb8711b8c2240ad8f3711857ee9d188b3"
+  },
+  {
+   "path": "design-system/assets/icons/circle.svg",
+   "source": "npm lucide-react@1.57.0 Circle",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/cards/UiBlocks.tsx"
+   ],
+   "size": 228,
+   "sha256": "99e9004ec1bffa7dcae39b57d5ed89b161085852c8bc013591a0629f904bbb13"
+  },
+  {
+   "path": "design-system/assets/icons/clipboard-list.svg",
+   "source": "npm lucide-react@1.57.0 ClipboardList",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/quick/QuickSend.tsx"
+   ],
+   "size": 444,
+   "sha256": "8f4b90a1f52628f18889de6c24d453bfd1d51dd8c81cecce357378011103df3c"
+  },
+  {
+   "path": "design-system/assets/icons/clock.svg",
+   "source": "npm lucide-react@1.57.0 Clock",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/cards/Cards.tsx",
+    "apps/web/src/cards/UiBlocks.tsx",
+    "apps/web/src/chat/Events.tsx",
+    "apps/web/src/details/RoutinesSection.tsx",
+    "apps/web/src/details/TasksTab.tsx"
+   ],
+   "size": 257,
+   "sha256": "f433a2b56595606ad6c4b11b04c57487986395160719971eff2a74da4b6b9187"
+  },
+  {
+   "path": "design-system/assets/icons/copy.svg",
+   "source": "npm lucide-react@1.57.0 Copy",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Message.tsx",
+    "apps/web/src/chat/MessageSheet.tsx",
+    "apps/web/src/details/kit.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 323,
+   "sha256": "35052f378ddfd6082f318c5a337467589998bf0d0afb979c356b01d48a194326"
+  },
+  {
+   "path": "design-system/assets/icons/cpu.svg",
+   "source": "npm lucide-react@1.57.0 Cpu",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/details/kit.tsx",
+    "apps/web/src/palette/SearchPalette.tsx",
+    "apps/web/src/settings/SettingsDialog.tsx"
+   ],
+   "size": 598,
+   "sha256": "b5959feff21ee0740bc56b537266423a058c16192487ef37870b8cf33a73c113"
+  },
+  {
+   "path": "design-system/assets/icons/crown.svg",
+   "source": "npm lucide-react@1.57.0 Crown",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/details/GroupDetails.tsx"
+   ],
+   "size": 448,
+   "sha256": "7f60263d16a744e702f2e12d3ba238a90729ccb3c66b8ea11e6d8b9342202c0f"
+  },
+  {
+   "path": "design-system/assets/icons/download.svg",
+   "source": "npm lucide-react@1.57.0 Download",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Attachments.tsx",
+    "apps/web/src/chat/FilePreview.tsx",
+    "apps/web/src/details/LibraryTab.tsx",
+    "apps/web/src/settings/SkillsPage.tsx"
+   ],
+   "size": 304,
+   "sha256": "2df7b9a8c49e81b7de96f4ca6ea8dbf57cc3ace7d3fd79908ad064454c7c2b95"
+  },
+  {
+   "path": "design-system/assets/icons/ellipsis.svg",
+   "source": "npm lucide-react@1.57.0 Ellipsis",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Message.tsx",
+    "apps/web/src/details/GroupDetails.tsx",
+    "apps/web/src/details/RoutinesSection.tsx",
+    "apps/web/src/settings/ComputersPage.tsx",
+    "apps/web/src/settings/ProfilesPage.tsx"
+   ],
+   "size": 304,
+   "sha256": "264bedd09fd0be135ab8931f8731a899deefab0bd7c5de12924b888854d71b4f"
+  },
+  {
+   "path": "design-system/assets/icons/external-link.svg",
+   "source": "npm lucide-react@1.57.0 ExternalLink",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/cards/Cards.tsx",
+    "apps/web/src/cards/UiBlocks.tsx",
+    "apps/web/src/chat/Attachments.tsx",
+    "apps/web/src/connections/HarkApp.tsx",
+    "apps/web/src/connections/NtfyApp.tsx",
+    "apps/web/src/connections/SlackApp.tsx",
+    "apps/web/src/settings/HarnessesPage.tsx"
+   ],
+   "size": 318,
+   "sha256": "fe8d1e1185bfc248cb378394f1f18c3c313a70d8ea794064f9b2c536fceb6fa5"
+  },
+  {
+   "path": "design-system/assets/icons/eye-off.svg",
+   "source": "npm lucide-react@1.57.0 EyeOff",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 492,
+   "sha256": "9a487922782115503df6f589b697c8c4035ff93e15006730cddf0787b0933bce"
+  },
+  {
+   "path": "design-system/assets/icons/eye.svg",
+   "source": "npm lucide-react@1.57.0 Eye",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/computer/ComputerView.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 346,
+   "sha256": "39e6a09c3c819d5d191caef47700b040df92fdec020fe998d714fd09a843d13b"
+  },
+  {
+   "path": "design-system/assets/icons/file-archive.svg",
+   "source": "npm lucide-react@1.57.0 FileArchive",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Attachments.tsx"
+   ],
+   "size": 468,
+   "sha256": "858b5e8d5e9780327b65606a174ebf4d60746a4e695d65afd7cc328358c1787d"
+  },
+  {
+   "path": "design-system/assets/icons/file-audio.svg",
+   "source": "npm lucide-react@1.57.0 FileAudio",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Attachments.tsx"
+   ],
+   "size": 455,
+   "sha256": "d1f52f18498721418b8c923791fc971e4cda27093f9e69f9ccb0c20dabf1564d"
+  },
+  {
+   "path": "design-system/assets/icons/file-code.svg",
+   "source": "npm lucide-react@1.57.0 FileCode",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Attachments.tsx"
+   ],
+   "size": 432,
+   "sha256": "0e850c89d7953c37cd20fba56cc54113735cce54336b644f84907cb38b7a13d9"
+  },
+  {
+   "path": "design-system/assets/icons/file-image.svg",
+   "source": "npm lucide-react@1.57.0 FileImage",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Attachments.tsx"
+   ],
+   "size": 461,
+   "sha256": "254bde41b48a70c757a2dc86c952803314315e29c4b92e5a2eba770b9556424b"
+  },
+  {
+   "path": "design-system/assets/icons/file-pen.svg",
+   "source": "npm lucide-react@1.57.0 FilePen",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Steps.tsx"
+   ],
+   "size": 497,
+   "sha256": "cac4478d0e6b7c3840c83d74150a7f2c3ba2f86773e3b459873c3fb9ff99e70b"
+  },
+  {
+   "path": "design-system/assets/icons/file-spreadsheet.svg",
+   "source": "npm lucide-react@1.57.0 FileSpreadsheet",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Attachments.tsx"
+   ],
+   "size": 459,
+   "sha256": "5f1639317d20d3dbfd5fbea871e5f2fc76656e0488b9e3a07469a45e5b4e4401"
+  },
+  {
+   "path": "design-system/assets/icons/file-text.svg",
+   "source": "npm lucide-react@1.57.0 FileText",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Attachments.tsx",
+    "apps/web/src/chat/Steps.tsx",
+    "apps/web/src/details/SkillDialogs.tsx"
+   ],
+   "size": 434,
+   "sha256": "878b10fdb9b5bd9fad7114fb219dfbf81d2fef370294d883694463c7bf8c001b"
+  },
+  {
+   "path": "design-system/assets/icons/file-video.svg",
+   "source": "npm lucide-react@1.57.0 FileVideo",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Attachments.tsx"
+   ],
+   "size": 479,
+   "sha256": "bf463da8125a1c3c488e29b2ab64d6ec50518d0bea514ab1aeb73e47d6903a62"
+  },
+  {
+   "path": "design-system/assets/icons/file.svg",
+   "source": "npm lucide-react@1.57.0 File",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Attachments.tsx"
+   ],
+   "size": 357,
+   "sha256": "897e27912cee30bb81dfa1bd41ccd26ef0162d8e0d94ff1596c94bde39650760"
+  },
+  {
+   "path": "design-system/assets/icons/flask-conical.svg",
+   "source": "npm lucide-react@1.57.0 FlaskConical",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/details/kit.tsx"
+   ],
+   "size": 369,
+   "sha256": "b523cf88841cd0fd8d4ba884b835e0b561f6b9f461be9784097fdb5dc99eeed5"
+  },
+  {
+   "path": "design-system/assets/icons/folder-check.svg",
+   "source": "npm lucide-react@1.57.0 FolderCheck",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/cards/Cards.tsx"
+   ],
+   "size": 355,
+   "sha256": "0832b1a88bd70dbf6899e5b7e0ea5db408aa9df75b87856bd262b9002b550c55"
+  },
+  {
+   "path": "design-system/assets/icons/folder-input.svg",
+   "source": "npm lucide-react@1.57.0 FolderInput",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 382,
+   "sha256": "85b083200298541f323efca755cba5559e4b29c40f5865994df457d099138e20"
+  },
+  {
+   "path": "design-system/assets/icons/folder.svg",
+   "source": "npm lucide-react@1.57.0 Folder",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/details/autonomy.tsx"
+   ],
+   "size": 324,
+   "sha256": "1612d3c740ae205188618c6a188a919de4ed05155518c35e607815685701b21a"
+  },
+  {
+   "path": "design-system/assets/icons/globe.svg",
+   "source": "npm lucide-react@1.57.0 Globe",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/cards/Cards.tsx",
+    "apps/web/src/chat/Markdown.tsx",
+    "apps/web/src/chat/Steps.tsx",
+    "apps/web/src/computer/ComputerView.tsx"
+   ],
+   "size": 319,
+   "sha256": "ab0c46496dfe84fe7a3367b4dd45472ba240ddbb7989cdf01b330a26177cf9e9"
+  },
+  {
+   "path": "design-system/assets/icons/hash.svg",
+   "source": "npm lucide-react@1.57.0 Hash",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/cards/Cards.tsx",
+    "apps/web/src/chat/Message.tsx",
+    "apps/web/src/chat/MessageSheet.tsx"
+   ],
+   "size": 361,
+   "sha256": "3613781f917a017c157165248acf1be3eeaf7cd4979a06e1939e130d520a13ce"
+  },
+  {
+   "path": "design-system/assets/icons/info.svg",
+   "source": "npm lucide-react@1.57.0 Info",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Events.tsx",
+    "apps/web/src/settings/SettingsDialog.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 282,
+   "sha256": "af046f4fbfd2dd5e65238ddfe759c5fd22b43acf73f2851655e8859c1954b3ca"
+  },
+  {
+   "path": "design-system/assets/icons/key-round.svg",
+   "source": "npm lucide-react@1.57.0 KeyRound",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/cards/Cards.tsx"
+   ],
+   "size": 439,
+   "sha256": "c631587686cd5b6b1eaf0747c6605e8e9478b637435cb63c803288d2e1f933c7"
+  },
+  {
+   "path": "design-system/assets/icons/keyboard.svg",
+   "source": "npm lucide-react@1.57.0 Keyboard",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/computer/ComputerView.tsx"
+   ],
+   "size": 459,
+   "sha256": "3333160cd65c6ccd9c99a248a41d93cf6f803ed3032e793d0cf7cf7d567210ce"
+  },
+  {
+   "path": "design-system/assets/icons/laptop.svg",
+   "source": "npm lucide-react@1.57.0 Laptop",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/settings/ComputersPage.tsx"
+   ],
+   "size": 389,
+   "sha256": "681f9bc0b63e9f54354974d407e42b0340e88edd9adfa75b0bce232b74408a1a"
+  },
+  {
+   "path": "design-system/assets/icons/link-2.svg",
+   "source": "npm lucide-react@1.57.0 Link2",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/quick/QuickSend.tsx"
+   ],
+   "size": 316,
+   "sha256": "b398d0296d5154f4e91d70fdfe20e0fddfc9e092c039a4a166bbe87c8aac8f93"
+  },
+  {
+   "path": "design-system/assets/icons/loader-circle.svg",
+   "source": "npm lucide-react@1.57.0 LoaderCircle",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Steps.tsx",
+    "apps/web/src/details/RoutinesSection.tsx",
+    "apps/web/src/details/TasksTab.tsx",
+    "packages/ui/src/primitives/buttons.tsx"
+   ],
+   "size": 233,
+   "sha256": "31043067d034cfdd42e3996de98860b074c4f08c71fcc1e1b15de3e27cf16e09"
+  },
+  {
+   "path": "design-system/assets/icons/log-in.svg",
+   "source": "npm lucide-react@1.57.0 LogIn",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/settings/HarnessesPage.tsx"
+   ],
+   "size": 305,
+   "sha256": "174156b92c24eed6efd2c42938836fa0f2f51fdd57a4314b2444a42d6909d828"
+  },
+  {
+   "path": "design-system/assets/icons/mail-open.svg",
+   "source": "npm lucide-react@1.57.0 MailOpen",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 371,
+   "sha256": "c68a2fc3eefe7244339c075826698e4e3733a158dee10387163fcbf789a804a0"
+  },
+  {
+   "path": "design-system/assets/icons/mail.svg",
+   "source": "npm lucide-react@1.57.0 Mail",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 300,
+   "sha256": "3ddf19fef4be29f921a9a01304bcae124c88e04cfa758394cef8d24e3bcbd224"
+  },
+  {
+   "path": "design-system/assets/icons/maximize-2.svg",
+   "source": "npm lucide-react@1.57.0 Maximize2",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/computer/ScreenThumbnail.tsx"
+   ],
+   "size": 297,
+   "sha256": "24036c23ba25b1eb17da48736b7af768cddaeff6bbf25a693524555ba2f4d44f"
+  },
+  {
+   "path": "design-system/assets/icons/message-circle.svg",
+   "source": "npm lucide-react@1.57.0 MessageCircle",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/voice/CallBar.tsx"
+   ],
+   "size": 329,
+   "sha256": "ba780e95614b0f098fb59f5dc52b5cb856fee3387e29e2fdd9e3b3ec31d0b21d"
+  },
+  {
+   "path": "design-system/assets/icons/message-square-plus.svg",
+   "source": "npm lucide-react@1.57.0 MessageSquarePlus",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Steps.tsx",
+    "apps/web/src/palette/SearchPalette.tsx"
+   ],
+   "size": 371,
+   "sha256": "97e3429d071d64a9c0d25dbbcb27f5c6dac011fead68360676641cdf9954e56f"
+  },
+  {
+   "path": "design-system/assets/icons/message-square-quote.svg",
+   "source": "npm lucide-react@1.57.0 MessageSquareQuote",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Message.tsx"
+   ],
+   "size": 405,
+   "sha256": "4ff8297ddb30fbfa39ffdfe9c477bf350b6b36438d24cc8e5d09d807a529a0bd"
+  },
+  {
+   "path": "design-system/assets/icons/message-square.svg",
+   "source": "npm lucide-react@1.57.0 MessageSquare",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/details/GroupDetails.tsx",
+    "apps/web/src/search/SearchView.tsx"
+   ],
+   "size": 321,
+   "sha256": "1c4a17b806f86311417ba4ba9b415d692ccfa5d27b06bd362caa44308dc7a0f6"
+  },
+  {
+   "path": "design-system/assets/icons/mic-off.svg",
+   "source": "npm lucide-react@1.57.0 MicOff",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/voice/CallBar.tsx"
+   ],
+   "size": 431,
+   "sha256": "e2688b445d59feee2753e964b21cc1b9ec91a8dc73fcbaadaca55d6667b641c2"
+  },
+  {
+   "path": "design-system/assets/icons/mic.svg",
+   "source": "npm lucide-react@1.57.0 Mic",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/DictationButton.tsx",
+    "apps/web/src/voice/CallBar.tsx"
+   ],
+   "size": 312,
+   "sha256": "087b74daa2e4dec0279f397897c468f1eab97cd71c891a3db62283e185487046"
+  },
+  {
+   "path": "design-system/assets/icons/minimize-2.svg",
+   "source": "npm lucide-react@1.57.0 Minimize2",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/computer/ComputerView.tsx"
+   ],
+   "size": 299,
+   "sha256": "727a408af0b0c5659fe81cac3f8b11f647ae2209e7ece7eab6b1c9551d0ae3e3"
+  },
+  {
+   "path": "design-system/assets/icons/monitor-off.svg",
+   "source": "npm lucide-react@1.57.0 MonitorOff",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/computer/ComputerView.tsx"
+   ],
+   "size": 398,
+   "sha256": "bc9f33b8205d76f31d84bd1592e30b695ae8a09d957a377100ca8c38632a79d6"
+  },
+  {
+   "path": "design-system/assets/icons/monitor.svg",
+   "source": "npm lucide-react@1.57.0 Monitor",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/app/fallbacks.tsx",
+    "apps/web/src/cards/Cards.tsx",
+    "apps/web/src/chat/ChatView.tsx",
+    "apps/web/src/chat/Steps.tsx",
+    "apps/web/src/palette/SearchPalette.tsx",
+    "apps/web/src/settings/ComputersPage.tsx",
+    "apps/web/src/settings/SettingsDialog.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 332,
+   "sha256": "405c96c97a3d873c005e9f1e9d7da9f44be82cf5a2677d735a9bbdfe7419dc02"
+  },
+  {
+   "path": "design-system/assets/icons/moon.svg",
+   "source": "npm lucide-react@1.57.0 Moon",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/computer/ComputerView.tsx",
+    "apps/web/src/computer/ScreenThumbnail.tsx",
+    "apps/web/src/palette/SearchPalette.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 316,
+   "sha256": "68982efa4ddca9e1cfdc8442b97874af2a01662abeda5934bf1edb3e8383e076"
+  },
+  {
+   "path": "design-system/assets/icons/mouse-pointer-2.svg",
+   "source": "npm lucide-react@1.57.0 MousePointer2",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/computer/ComputerView.tsx"
+   ],
+   "size": 338,
+   "sha256": "91c1eab17b96a9526368be7befdb031d1fec015daf7708ce7bed1af0c3bd2387"
+  },
+  {
+   "path": "design-system/assets/icons/panel-left.svg",
+   "source": "npm lucide-react@1.57.0 PanelLeft",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/palette/SearchPalette.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 268,
+   "sha256": "49c452095e1f28576a5c27612fca6bd088d3540528bcd50fe7f54400b887ca4f"
+  },
+  {
+   "path": "design-system/assets/icons/paperclip.svg",
+   "source": "npm lucide-react@1.57.0 Paperclip",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Composer.tsx"
+   ],
+   "size": 326,
+   "sha256": "886491e2c563b5454fe388c46e681829835f1962c36ca3d1646b4f5c02c88ef3"
+  },
+  {
+   "path": "design-system/assets/icons/pencil.svg",
+   "source": "npm lucide-react@1.57.0 Pencil",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/details/BotHeader.tsx",
+    "apps/web/src/details/InstructionsSection.tsx",
+    "apps/web/src/details/RoutinesSection.tsx",
+    "apps/web/src/settings/ComputersPage.tsx",
+    "apps/web/src/settings/ProfilesPage.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 361,
+   "sha256": "e6cc1cd8962d9239331d167d906a770507a663a09eb8dcfdafc216118a8e4e0a"
+  },
+  {
+   "path": "design-system/assets/icons/pin-off.svg",
+   "source": "npm lucide-react@1.57.0 PinOff",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 396,
+   "sha256": "f8c97ca53c70b26d47b83224cb2a29a5b7d574aa0fe2b9895db93a854f6ad640"
+  },
+  {
+   "path": "design-system/assets/icons/pin.svg",
+   "source": "npm lucide-react@1.57.0 Pin",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 434,
+   "sha256": "2eb80a6f766886722964770892ffc71b290d381ee2aa25746c6217159e2e03ab"
+  },
+  {
+   "path": "design-system/assets/icons/play.svg",
+   "source": "npm lucide-react@1.57.0 Play",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/details/RoutinesSection.tsx",
+    "apps/web/src/voice/VoicePicker.tsx"
+   ],
+   "size": 288,
+   "sha256": "2ad5bfa7b00e9a6db0c47ab96e5ffeafe22edac3bfe3b1a8eece65d0cde41915"
+  },
+  {
+   "path": "design-system/assets/icons/plug.svg",
+   "source": "npm lucide-react@1.57.0 Plug",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Steps.tsx"
+   ],
+   "size": 351,
+   "sha256": "281725207f8bc18175e0e23939be7eaab6b2d8efe55afd6c575f758669d49048"
+  },
+  {
+   "path": "design-system/assets/icons/plus.svg",
+   "source": "npm lucide-react@1.57.0 Plus",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Composer.tsx",
+    "apps/web/src/chat/NewChat.tsx",
+    "apps/web/src/details/GroupDetails.tsx",
+    "apps/web/src/details/LibraryTab.tsx",
+    "apps/web/src/details/MemorySection.tsx",
+    "apps/web/src/details/RoutinesSection.tsx",
+    "apps/web/src/palette/SearchPalette.tsx",
+    "apps/web/src/settings/ComputersPage.tsx",
+    "apps/web/src/settings/HarnessesPage.tsx",
+    "apps/web/src/settings/ProfilesPage.tsx",
+    "apps/web/src/settings/SkillsPage.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 240,
+   "sha256": "e7f8d38f7c201cbc2090308bbf681fcdbfd3b81debf3d138caf6055c5aea8e85"
+  },
+  {
+   "path": "design-system/assets/icons/quote.svg",
+   "source": "npm lucide-react@1.57.0 Quote",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/quick/QuickSend.tsx"
+   ],
+   "size": 475,
+   "sha256": "1c457afa1572e0f16d696e23769cae490e50958c7e1535978eb6c50be5ab4663"
+  },
+  {
+   "path": "design-system/assets/icons/refresh-cw.svg",
+   "source": "npm lucide-react@1.57.0 RefreshCw",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/onboarding/Onboarding.tsx",
+    "apps/web/src/settings/ComputersPage.tsx",
+    "apps/web/src/settings/HarnessesPage.tsx",
+    "apps/web/src/settings/PlanLimits.tsx",
+    "apps/web/src/settings/Updates.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 380,
+   "sha256": "cdd25dde31fa35825989ef118287d84495194cbf5c5f1bdba4b290dbe32771fb"
+  },
+  {
+   "path": "design-system/assets/icons/reply.svg",
+   "source": "npm lucide-react@1.57.0 Reply",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Message.tsx",
+    "apps/web/src/chat/MessageSheet.tsx"
+   ],
+   "size": 262,
+   "sha256": "567d8d4f01f626096aca5bc79418cfc9e5dcfbad02a146fe8862c8ff4c1a02f4"
+  },
+  {
+   "path": "design-system/assets/icons/rotate-ccw.svg",
+   "source": "npm lucide-react@1.57.0 RotateCcw",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/computer/ComputerView.tsx",
+    "apps/web/src/computer/TerminalPane.tsx",
+    "apps/web/src/details/ComputerTab.tsx",
+    "apps/web/src/details/SessionSection.tsx"
+   ],
+   "size": 281,
+   "sha256": "67dc9542098ebbe2f43f5ab0cd748ff7928bd43411b95945a9377b2f16209ad5"
+  },
+  {
+   "path": "design-system/assets/icons/search.svg",
+   "source": "npm lucide-react@1.57.0 Search",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/FindBar.tsx",
+    "apps/web/src/chat/Steps.tsx",
+    "apps/web/src/connections/ConnectAppsDialog.tsx",
+    "apps/web/src/details/SkillDialogs.tsx",
+    "apps/web/src/dialogs/NewGroupForm.tsx",
+    "apps/web/src/palette/SearchPalette.tsx",
+    "apps/web/src/search/SearchView.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 261,
+   "sha256": "568abc07422c5506b283842263188d5f58279f7ed67acbd26dc329a83fb68aba"
+  },
+  {
+   "path": "design-system/assets/icons/server.svg",
+   "source": "npm lucide-react@1.57.0 Server",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/settings/ComputersPage.tsx"
+   ],
+   "size": 401,
+   "sha256": "c0de5bff586707cd35ce7ef149b0b006ca1c3271e78846232d63000f9d147423"
+  },
+  {
+   "path": "design-system/assets/icons/settings-2.svg",
+   "source": "npm lucide-react@1.57.0 Settings2",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/computer/ComputerView.tsx",
+    "apps/web/src/dialogs/NewBotForm.tsx"
+   ],
+   "size": 316,
+   "sha256": "2fd7bf2ccc05a566582a7a9fa8ec8c19961952ef8228487117ad3111c0554a46"
+  },
+  {
+   "path": "design-system/assets/icons/settings.svg",
+   "source": "npm lucide-react@1.57.0 Settings",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/app/fallbacks.tsx",
+    "apps/web/src/palette/SearchPalette.tsx",
+    "apps/web/src/settings/SettingsDialog.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx",
+    "apps/web/src/voice/CallBar.tsx"
+   ],
+   "size": 572,
+   "sha256": "b8ac8c262702754be0b32380299fd7ca4ed62350079e66dd89e3c14518ba26cd"
+  },
+  {
+   "path": "design-system/assets/icons/shield-check.svg",
+   "source": "npm lucide-react@1.57.0 ShieldCheck",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/cards/Cards.tsx",
+    "apps/web/src/chat/Events.tsx",
+    "apps/web/src/chat/Steps.tsx",
+    "apps/web/src/palette/SearchPalette.tsx",
+    "apps/web/src/settings/ComputersPage.tsx",
+    "apps/web/src/settings/SettingsDialog.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 399,
+   "sha256": "d087acc194ac8d11a6270ffd403c00d134fdc07b2fded4be02a5594c4d589cf0"
+  },
+  {
+   "path": "design-system/assets/icons/shield-x.svg",
+   "source": "npm lucide-react@1.57.0 ShieldX",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Events.tsx"
+   ],
+   "size": 429,
+   "sha256": "9561acb448db9c44c9e0693b35d22fb210c94a27d69d1278fd21a3a811bffbd0"
+  },
+  {
+   "path": "design-system/assets/icons/shuffle.svg",
+   "source": "npm lucide-react@1.57.0 Shuffle",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/details/BotHeader.tsx",
+    "apps/web/src/dialogs/NewBotForm.tsx"
+   ],
+   "size": 434,
+   "sha256": "901fe27022ace881d3acbc68ad91cecf778bdafd41be373b6fd8b62fd91ae11b"
+  },
+  {
+   "path": "design-system/assets/icons/sliders-horizontal.svg",
+   "source": "npm lucide-react@1.57.0 SlidersHorizontal",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/search/SearchView.tsx"
+   ],
+   "size": 420,
+   "sha256": "491666e7863f17c9966191f544804acdcf648f4ffd22bec1fe04b4dc48f2defa"
+  },
+  {
+   "path": "design-system/assets/icons/smartphone.svg",
+   "source": "npm lucide-react@1.57.0 Smartphone",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/computer/ComputerView.tsx"
+   ],
+   "size": 278,
+   "sha256": "25c0434f47786e4ffa6bf1f0a6656fa47894c247104e26117a550e9626da3509"
+  },
+  {
+   "path": "design-system/assets/icons/smile-plus.svg",
+   "source": "npm lucide-react@1.57.0 SmilePlus",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Message.tsx"
+   ],
+   "size": 386,
+   "sha256": "57587e14b0cc6bbfe4ae356f172c730823ce817e65af5249278059e56d9c135f"
+  },
+  {
+   "path": "design-system/assets/icons/sparkles.svg",
+   "source": "npm lucide-react@1.57.0 Sparkles",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Composer.tsx",
+    "apps/web/src/chat/Events.tsx",
+    "apps/web/src/details/LibraryTab.tsx",
+    "apps/web/src/details/SkillDialogs.tsx",
+    "apps/web/src/palette/SearchPalette.tsx",
+    "apps/web/src/settings/SettingsDialog.tsx",
+    "apps/web/src/settings/SkillsPage.tsx"
+   ],
+   "size": 557,
+   "sha256": "5d183c9ad3ff48e4c0faea313cf03571fd4e01dfb056a722636eccd6bc566d0a"
+  },
+  {
+   "path": "design-system/assets/icons/square-terminal.svg",
+   "source": "npm lucide-react@1.57.0 SquareTerminal",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Steps.tsx",
+    "apps/web/src/details/ComputerTab.tsx",
+    "apps/web/src/details/kit.tsx"
+   ],
+   "size": 307,
+   "sha256": "22ad4376e13c464470cb33ab793fe9ecfdd30e483b514396d62520840ee56220"
+  },
+  {
+   "path": "design-system/assets/icons/square.svg",
+   "source": "npm lucide-react@1.57.0 Square",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Composer.tsx",
+    "apps/web/src/chat/DictationButton.tsx",
+    "apps/web/src/details/TasksTab.tsx"
+   ],
+   "size": 243,
+   "sha256": "597d675d72061bd06ab3fb3bb3c618d4da0d75d3473c0563eecbbadd32a37abb"
+  },
+  {
+   "path": "design-system/assets/icons/sun-moon.svg",
+   "source": "npm lucide-react@1.57.0 SunMoon",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 442,
+   "sha256": "b605164941261ec9bfdb0b4cdefe59f9f55a2464978f0d5966ef92f692cbfa7d"
+  },
+  {
+   "path": "design-system/assets/icons/sun.svg",
+   "source": "npm lucide-react@1.57.0 Sun",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/palette/SearchPalette.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 485,
+   "sha256": "c656a492f2d3479c5cc6dcc12be15b8c9d954a20517bfbbb0e2aa924b2da1c57"
+  },
+  {
+   "path": "design-system/assets/icons/trash-2.svg",
+   "source": "npm lucide-react@1.57.0 Trash2",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/details/GroupDetails.tsx",
+    "apps/web/src/details/MemorySection.tsx",
+    "apps/web/src/details/RoutinesSection.tsx",
+    "apps/web/src/details/SessionSection.tsx",
+    "apps/web/src/details/SkillDialogs.tsx",
+    "apps/web/src/settings/ComputersPage.tsx",
+    "apps/web/src/settings/HarnessesPage.tsx",
+    "apps/web/src/settings/PermissionsPage.tsx",
+    "apps/web/src/settings/ProfilesPage.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 379,
+   "sha256": "452b179a115db41f4a85ef6184a8a093f64650de6e900b10f8f6d43510f48423"
+  },
+  {
+   "path": "design-system/assets/icons/triangle-alert.svg",
+   "source": "npm lucide-react@1.57.0 TriangleAlert",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/cards/Cards.tsx",
+    "apps/web/src/chat/Events.tsx",
+    "apps/web/src/computer/ComputerView.tsx",
+    "apps/web/src/details/SkillDialogs.tsx",
+    "apps/web/src/details/autonomy.tsx"
+   ],
+   "size": 331,
+   "sha256": "d508eb423ddbbfeaf4903286b3640a1fbee1ad2707b73998ab7246480b3a6844"
+  },
+  {
+   "path": "design-system/assets/icons/unplug.svg",
+   "source": "npm lucide-react@1.57.0 Unplug",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/computer/ComputerView.tsx",
+    "apps/web/src/computer/ScreenThumbnail.tsx"
+   ],
+   "size": 481,
+   "sha256": "b2b63a149129e2749c70e989437c6f349d19828b66702f70f978a4abac6ed1cd"
+  },
+  {
+   "path": "design-system/assets/icons/user-minus.svg",
+   "source": "npm lucide-react@1.57.0 UserMinus",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/details/GroupDetails.tsx"
+   ],
+   "size": 329,
+   "sha256": "b44829fc90a90c124fa873a3f422ef3a7d63bdeac21a1e5ae33b0917b2cac101"
+  },
+  {
+   "path": "design-system/assets/icons/user-round.svg",
+   "source": "npm lucide-react@1.57.0 UserRound",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/settings/ProfilesPage.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 265,
+   "sha256": "cf183c40ec6f9de7e093fe1922af0aa8467ea010f8df12d0f22b2c97c46ffdf3"
+  },
+  {
+   "path": "design-system/assets/icons/user.svg",
+   "source": "npm lucide-react@1.57.0 User",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/search/SearchView.tsx"
+   ],
+   "size": 285,
+   "sha256": "bf97f134a4aee7f5732c95e917791795c3a5dda5d7ef5f22ba8c28a31a4b2ddc"
+  },
+  {
+   "path": "design-system/assets/icons/users-round.svg",
+   "source": "npm lucide-react@1.57.0 UsersRound",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/settings/SettingsDialog.tsx",
+    "apps/web/src/sidebar/Sidebar.tsx"
+   ],
+   "size": 324,
+   "sha256": "ecdf3017a9529f0ccd7f7ad58b3fd9d8b394e81a3593bbfcdc2b9be4912cb946"
+  },
+  {
+   "path": "design-system/assets/icons/users.svg",
+   "source": "npm lucide-react@1.57.0 Users",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Events.tsx",
+    "apps/web/src/chat/NewChat.tsx",
+    "apps/web/src/chat/Steps.tsx",
+    "apps/web/src/palette/SearchPalette.tsx",
+    "apps/web/src/quick/QuickSend.tsx",
+    "apps/web/src/search/SearchView.tsx"
+   ],
+   "size": 373,
+   "sha256": "e10dd27ededa1a8e554e051dd811acae0dc0447671bebaf287b4f47ebc938814"
+  },
+  {
+   "path": "design-system/assets/icons/wifi-off.svg",
+   "source": "npm lucide-react@1.57.0 WifiOff",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/app/App.tsx"
+   ],
+   "size": 488,
+   "sha256": "cdc38366e468b2dfd9c23a2bc69a38f5d10b4f2e5141b6c4e58fb44bed29a892"
+  },
+  {
+   "path": "design-system/assets/icons/wrench.svg",
+   "source": "npm lucide-react@1.57.0 Wrench",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/chat/Steps.tsx"
+   ],
+   "size": 399,
+   "sha256": "a6b78f7c31f4255088d12ae2371936c99a0d722f31f3291398d519527b91b4cc"
+  },
+  {
+   "path": "design-system/assets/icons/x.svg",
+   "source": "npm lucide-react@1.57.0 X",
+   "in_use": true,
+   "treatment": "exported from the icon library",
+   "license": "ISC (Lucide)",
+   "note": "",
+   "used_by": [
+    "apps/web/src/app/fallbacks.tsx",
+    "apps/web/src/chat/Attachments.tsx",
+    "apps/web/src/chat/ChatView.tsx",
+    "apps/web/src/chat/Composer.tsx",
+    "apps/web/src/chat/DictationButton.tsx",
+    "apps/web/src/chat/FindBar.tsx",
+    "apps/web/src/chat/NewChat.tsx",
+    "apps/web/src/connections/ConnectAppsDialog.tsx",
+    "apps/web/src/details/DetailsPane.tsx",
+    "apps/web/src/details/LibraryTab.tsx",
+    "apps/web/src/details/SkillDialogs.tsx",
+    "apps/web/src/details/autonomy.tsx",
+    "apps/web/src/quick/QuickSend.tsx",
+    "apps/web/src/search/SearchView.tsx",
+    "apps/web/src/settings/SettingsDialog.tsx",
+    "apps/web/src/voice/CallBar.tsx",
+    "apps/web/src/voice/VoiceChatLine.tsx",
+    "packages/ui/src/primitives/card.tsx",
+    "packages/ui/src/primitives/overlay.tsx"
+   ],
+   "size": 244,
+   "sha256": "6a7ab9e7d3565feecb39085ec2afbbbe093938ca5a537aa78dce20e720f514b5"
+  },
+  {
+   "path": "design-system/desktop/connect.html",
+   "source": "apps/desktop/src/connect.html",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 3801,
+   "sha256": "a9c6dabc38e555bba6e006fa8fd99652e8ca04ae642fc0e1deecb12f0252eebc"
+  },
+  {
+   "path": "design-system/index.html",
+   "source": "written for this repository",
+   "in_use": null,
+   "treatment": "built preview",
+   "license": "see THIRD-PARTY-NOTICES.md",
+   "note": "",
+   "used_by": [],
+   "size": 1782065,
+   "sha256": "01f0fc65f1de9637742c9ae5cf24944a5349c5829f3f2af3579716ceb01d07f9"
+  },
+  {
+   "path": "design-system/mobile/theme.ts",
+   "source": "apps/mobile/src/theme.ts",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "Color, size and motion values are described in the source as measured from Grok Bot 0.70.2",
+   "used_by": [],
+   "size": 3833,
+   "sha256": "737c5ef37a12ced3e7a24f472f05182f4d30009d2f05b8f91267fe7008f41eb1"
+  },
+  {
+   "path": "design-system/mobile/ui/Avatar.tsx",
+   "source": "apps/mobile/src/ui/Avatar.tsx",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 2640,
+   "sha256": "8f948bd5136543ac8c87a743c77c09d009c24f3953e39d775696b326f0fcf190"
+  },
+  {
+   "path": "design-system/mobile/ui/Icon.tsx",
+   "source": "apps/mobile/src/ui/Icon.tsx",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "Names Apple SF Symbols and Google Material Symbols; no artwork is included",
+   "used_by": [],
+   "size": 1957,
+   "sha256": "f7d533cdb24d962df5d3cf6eb0333290f5837a35dd9b38838f3ec41003c00c42"
+  },
+  {
+   "path": "design-system/mobile/ui/NativeBar.tsx",
+   "source": "apps/mobile/src/ui/NativeBar.tsx",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 3226,
+   "sha256": "e0d5df01cd25a1cec93f736fbf978e8a863963df2c61fb6e619d1f7dbad667bc"
+  },
+  {
+   "path": "design-system/mobile/ui/glass.tsx",
+   "source": "apps/mobile/src/ui/glass.tsx",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 2734,
+   "sha256": "b025c9959265c9f1e8c9d294e5697f5f64be0fe12dfcabbbdf89d3562c3ee22c"
+  },
+  {
+   "path": "design-system/package.json",
+   "source": "written for this repository",
+   "in_use": null,
+   "treatment": "new: preview or documentation",
+   "license": "",
+   "note": "",
+   "used_by": [],
+   "size": 482,
+   "sha256": "75616cfc2bcbf3097b6cc66873bd32d7853f2f4bdcbcf22f98c109cb3aefbedf"
+  },
+  {
+   "path": "design-system/preview/build.ts",
+   "source": "written for this repository",
+   "in_use": null,
+   "treatment": "new: preview or documentation",
+   "license": "",
+   "note": "",
+   "used_by": [],
+   "size": 337,
+   "sha256": "8e6f2edeaf8a3d4f6751b7276a961d8fae274ce80cb7f17baa2f49d802058719"
+  },
+  {
+   "path": "design-system/preview/bundle.ts",
+   "source": "written for this repository",
+   "in_use": null,
+   "treatment": "new: preview or documentation",
+   "license": "",
+   "note": "",
+   "used_by": [],
+   "size": 2461,
+   "sha256": "e4e0f49c3bca9ec8d08364356b150998ee5a1804fa907a270524cf00a0963de0"
+  },
+  {
+   "path": "design-system/preview/data.json",
+   "source": "written for this repository",
+   "in_use": null,
+   "treatment": "new: preview or documentation",
+   "license": "",
+   "note": "",
+   "used_by": [],
+   "size": 19221,
+   "sha256": "7b004f238a15bbe1142a089a1f7d428384b3a4850822d99376ddf1311340b44a"
+  },
+  {
+   "path": "design-system/preview/icons.json",
+   "source": "written for this repository",
+   "in_use": null,
+   "treatment": "new: preview or documentation",
+   "license": "",
+   "note": "",
+   "used_by": [],
+   "size": 13043,
+   "sha256": "c8a7a31d022427dded62a91e755ea5f782af15ffb6d31c62a64c273ad2f656c6"
+  },
+  {
+   "path": "design-system/preview/kit.tsx",
+   "source": "written for this repository",
+   "in_use": null,
+   "treatment": "new: preview or documentation",
+   "license": "",
+   "note": "",
+   "used_by": [],
+   "size": 3576,
+   "sha256": "b11f3901c51bb113779769f27a8c4dd0d3415254c61a209a837cee3ad85e7fd3"
+  },
+  {
+   "path": "design-system/preview/preview.css",
+   "source": "written for this repository",
+   "in_use": null,
+   "treatment": "new: preview or documentation",
+   "license": "",
+   "note": "",
+   "used_by": [],
+   "size": 143,
+   "sha256": "16805536c14d2447d76bade2397b391f25814a893323b9a4d8fb31f1fc093b94"
+  },
+  {
+   "path": "design-system/preview/preview.tsx",
+   "source": "written for this repository",
+   "in_use": null,
+   "treatment": "new: preview or documentation",
+   "license": "",
+   "note": "",
+   "used_by": [],
+   "size": 28785,
+   "sha256": "c3eece15aec1119c604c7ebfec6e3466a857b7500e25d94904bac0c788fe9c2d"
+  },
+  {
+   "path": "design-system/src/Icon.tsx",
+   "source": "packages/ui/src/Icon.tsx",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 1372,
+   "sha256": "09e05659956ff15443cbf3898edfdb891814761ccac7bf7ab1da449e41aa713d"
+  },
+  {
+   "path": "design-system/src/avatar/Avatar.tsx",
+   "source": "packages/ui/src/avatar/Avatar.tsx",
+   "in_use": true,
+   "treatment": "trimmed: unused parts moved to the archive",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 7484,
+   "sha256": "3b103e36c87ea7885a8b701aa4f440ada2ed324ec3fa1f180c9f1dea126a3cbb"
+  },
+  {
+   "path": "design-system/src/avatar/AvatarPicker.tsx",
+   "source": "packages/ui/src/avatar/AvatarPicker.tsx",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 2857,
+   "sha256": "d34a96b1dc117d99277f75a128b98d3c1be17dc300d85059288bf7d86a51b39f"
+  },
+  {
+   "path": "design-system/src/avatar/model.ts",
+   "source": "packages/ui/src/avatar/model.ts",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 381,
+   "sha256": "9724a6faa7737c512e9057ceec8535716310ea5d21fc49392a468460f4e7aa47"
+  },
+  {
+   "path": "design-system/src/avatar/palette.ts",
+   "source": "packages/ui/src/avatar/palette.ts",
+   "in_use": true,
+   "treatment": "trimmed: unused parts moved to the archive",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 3763,
+   "sha256": "d9c0cdf86c19a59c1a669f0daf20c81cf8aa68b3694bdca5f529aac0847270ec"
+  },
+  {
+   "path": "design-system/src/avatar/shapes.ts",
+   "source": "packages/ui/src/avatar/shapes.ts",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 7416,
+   "sha256": "731157606718ea9d3279373a1390ea401523e2c9a2541583fad2bfc93c280925"
+  },
+  {
+   "path": "design-system/src/cn.ts",
+   "source": "packages/ui/src/cn.ts",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 228,
+   "sha256": "fdf5490b4b8549e1dd844e7cf1173759d143db5bbc16edd9ca2661435094bcbb"
+  },
+  {
+   "path": "design-system/src/index.ts",
+   "source": "packages/ui/src/index.ts",
+   "in_use": true,
+   "treatment": "trimmed: unused parts moved to the archive",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 2714,
+   "sha256": "86b85676255ea0c263da7532d3c6fc4c133ba9832d8a37eb68a0f01d8f3f8ea5"
+  },
+  {
+   "path": "design-system/src/primitives/buttons.tsx",
+   "source": "packages/ui/src/primitives/buttons.tsx",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 7103,
+   "sha256": "171f81f8a8eaee70f480aba5c95d66c9c783d3aac2d316c0332229e7116e5ad2"
+  },
+  {
+   "path": "design-system/src/primitives/card.tsx",
+   "source": "packages/ui/src/primitives/card.tsx",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 8122,
+   "sha256": "ce8d948b55c82227e23501177b68c156d49feee723c87be50dfb4c0a90d1099d"
+  },
+  {
+   "path": "design-system/src/primitives/chat.tsx",
+   "source": "packages/ui/src/primitives/chat.tsx",
+   "in_use": true,
+   "treatment": "trimmed: unused parts moved to the archive",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 8046,
+   "sha256": "8da46b8b1ce80abeaf310fa914926ecefb6a1ed71d34af3ad074500d077903d0"
+  },
+  {
+   "path": "design-system/src/primitives/forms.tsx",
+   "source": "packages/ui/src/primitives/forms.tsx",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 8785,
+   "sha256": "cd46d3ae0e30d304e19f1464940c25b4a35e28efffeeaf04d0fe6447209a1395"
+  },
+  {
+   "path": "design-system/src/primitives/overlay.tsx",
+   "source": "packages/ui/src/primitives/overlay.tsx",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 32683,
+   "sha256": "033667f2fdd368efb6ddc3d5ebc866f8d3bd05aabfd08e940f400be5d7a17ee7"
+  },
+  {
+   "path": "design-system/src/primitives/table.tsx",
+   "source": "packages/ui/src/primitives/table.tsx",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 1159,
+   "sha256": "e6d24a01f9ed2e8ca22eea04c93c9d8608f48e6074a35334f9d021ffa297b421"
+  },
+  {
+   "path": "design-system/src/styles.css",
+   "source": "packages/ui/src/styles.css",
+   "in_use": true,
+   "treatment": "original, unchanged",
+   "license": "MIT (Leke Dobruna)",
+   "note": "",
+   "used_by": [],
+   "size": 449,
+   "sha256": "a047cf207bedc00ebcedb37eff3bcc9269f93b09fe0e5fcc37bb84f07f2a01e3"
+  },
+  {
+   "path": "design-system/src/tokens.css",
+   "source": "packages/ui/src/tokens.css",
+   "in_use": true,
+   "treatment": "trimmed: unused values moved to the archive",
+   "license": "MIT (Leke Dobruna)",
+   "note": "Color, size and motion values are described in the source as measured from Grok Bot 0.70.2",
+   "used_by": [],
+   "size": 20873,
+   "sha256": "d9cef22d07364e29fb922dc04ed91fe34377328e6f500468706e67bf2b702b6b"
+  },
+  {
+   "path": "design-system/tokens.json",
+   "source": "packages/ui/src/tokens.css; apps/web/src/app/app.css; layout.ts; apps/mobile/src/theme.ts",
+   "in_use": true,
+   "treatment": "generated: same values as the CSS, as JSON",
+   "license": "MIT (Leke Dobruna)",
+   "note": "Color, size and motion values are described in the source as measured from Grok Bot 0.70.2",
+   "used_by": [],
+   "size": 14841,
+   "sha256": "51a6f10b4152caf67587b6c48c8808e171d7e6ea8bd7bfceb0c169a1b3a7ff06"
+  }
+ ]
+}

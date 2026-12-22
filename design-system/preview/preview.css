@@ -1,0 +1,5 @@
+/* Preview page only. */
+@source "../preview";
+html, body, #root { height: auto; }
+body { overflow: auto; }
+html { scroll-padding-top: 72px; }

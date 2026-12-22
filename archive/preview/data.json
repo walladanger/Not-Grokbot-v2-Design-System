@@ -1,0 +1,105 @@
+{
+ "colors": [
+  {
+   "name": "luminous",
+   "light": "#ffffff",
+   "dark": "#f5f5f5"
+  },
+  {
+   "name": "scrim-heavy",
+   "light": "#000000e5",
+   "dark": "#000000f2"
+  },
+  {
+   "name": "tertiary",
+   "light": "#1c1c1c0f",
+   "dark": "#f5f5f50a"
+  },
+  {
+   "name": "icon-quaternary",
+   "light": "#1c1c1c52",
+   "dark": "#f5f5f54d"
+  },
+  {
+   "name": "icon-official",
+   "light": "#1680f3",
+   "dark": "#4d9bff"
+  },
+  {
+   "name": "accent-soft-disabled",
+   "light": "#1e86fc10",
+   "dark": "#1884fc0a"
+  },
+  {
+   "name": "danger-soft-disabled",
+   "light": "#fb2b3e10",
+   "dark": "#fc2c3e0a"
+  },
+  {
+   "name": "danger-bright",
+   "light": "#fb2b3e",
+   "dark": "#fc2c3e"
+  },
+  {
+   "name": "danger-line-faint",
+   "light": "#fb2b3e2b",
+   "dark": "#fc2c3e26"
+  },
+  {
+   "name": "success-hover",
+   "light": "#0d9655",
+   "dark": "#13bb6b"
+  },
+  {
+   "name": "success-disabled",
+   "light": "#10ab612b",
+   "dark": "#0e9f5a26"
+  },
+  {
+   "name": "success-soft-hover",
+   "light": "#14c16f2b",
+   "dark": "#14c37026"
+  },
+  {
+   "name": "success-soft-disabled",
+   "light": "#14c16f10",
+   "dark": "#14c3700a"
+  },
+  {
+   "name": "success-bright",
+   "light": "#14c16f",
+   "dark": "#14c370"
+  },
+  {
+   "name": "success-line-faint",
+   "light": "#14c16f2b",
+   "dark": "#14c37026"
+  },
+  {
+   "name": "warn-hover",
+   "light": "#c2730b",
+   "dark": "#ea8c10"
+  },
+  {
+   "name": "warn-disabled",
+   "light": "#da830e2b",
+   "dark": "#c8770c26"
+  },
+  {
+   "name": "warn-soft-hover",
+   "light": "#f593122b",
+   "dark": "#f6941226"
+  },
+  {
+   "name": "warn-soft-disabled",
+   "light": "#f5931210",
+   "dark": "#f694120a"
+  }
+ ],
+ "ease": {
+  "emphasized": "cubic-bezier(.1, .9, .2, 1)",
+  "overshoot": "cubic-bezier(.34, 1.56, .64, 1)",
+  "exit": "cubic-bezier(.4, 0, 1, 1)",
+  "spring": "linear(0, .01588 2%, .05618 4%, .11201 6%, .1768 8%, .2458 10%, .31562 12%, .38392 14%, .44914 16%, .51029 18%, .56683 20%, .61852 22%, .66534 24%, .70743 26%, .74501 28%, .77838 30%, .80788 32%, .83383 34%, .85658 36%, .87645 38%, .89376 40%, .92183 44%, .94282 48%, .95838 52%, .96984 56%, .97823 60%, .98435 64%, .98878 68%, .99198 72%, .99594 80%, .99829 90%, 1 100%)"
+ }
+}
