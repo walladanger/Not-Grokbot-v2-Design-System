@@ -18,6 +18,9 @@ import tray2 from "../assets/app-icons/tray@2x.png"
 import web192 from "../assets/app-icons/web-app-192.png"
 import web512 from "../assets/app-icons/web-app-512.png"
 import used from "./icons.json"
+import { LiveApp } from "../screens/demo/LiveApp.tsx"
+import { type Scene, scenes } from "../screens/demo/scenes.ts"
+import { Screens } from "./Screens.tsx"
 
 const t = data.tokens
 const colors = Object.entries(t.color) as [string, { light?: string; dark?: string; alias?: string }][]
@@ -38,7 +41,7 @@ const families: [string, (n: string) => boolean][] = [
   ["Shadow colors", (n) => /^sh-/.test(n)],
 ]
 const swatchGrid = "grid grid-cols-[repeat(auto-fill,minmax(190px,1fr))] gap-x-4 gap-y-3"
-const nav = [["color", "Color"], ["type", "Typography"], ["space", "Spacing and layout"], ["shape", "Corners, borders, shadows"], ["motion", "Motion"], ["buttons", "Buttons"], ["chat", "Chat"], ["cards", "Cards"], ["forms", "Forms"], ["overlays", "Menus and dialogs"], ["avatars", "Avatars"], ["appstyles", "App styles"], ["icons", "Icons"], ["images", "App icons"], ["mobile", "iPhone app"], ["desktop", "Desktop app"], ["gaps", "Gaps and rights"]] as const
+const nav = [["color", "Color"], ["type", "Typography"], ["space", "Spacing and layout"], ["shape", "Corners, borders, shadows"], ["motion", "Motion"], ["buttons", "Buttons"], ["chat", "Chat"], ["cards", "Cards"], ["forms", "Forms"], ["overlays", "Menus and dialogs"], ["avatars", "Avatars"], ["appstyles", "App styles"], ["screens", "Full screens"], ["icons", "Icons"], ["images", "App icons"], ["mobile", "iPhone app"], ["desktop", "Desktop app"], ["gaps", "Gaps and rights"]] as const
 
 function Replay({ name, value }: { name: string; value: string }) {
   const [k, setK] = useState(0)
@@ -162,7 +165,7 @@ function MobileTheme({ mode }: { mode: "light" | "dark" }) {
   )
 }
 
-function App() {
+function App({ open }: { open: (s: Scene) => void }) {
   return (
     <Page title="Design system" nav={nav} intro="Everything the app uses, drawn with its own code and values. Names match the source. The button at the top right switches theme.">
       <Section id="color" title="Color" note="Values are shown as light / dark.">{families.map(([title, f]) => <Group key={title} title={title} className={swatchGrid}>{pick(f).map(([n, v]) => <Swatch key={n} name={n} css={v.alias ?? `var(--ob-${n})`} {...(v.light ? { light: v.light, dark: v.dark! } : {})} />)}</Group>)}</Section>
@@ -183,6 +186,7 @@ function App() {
         <Group title="Easing" className="grid grid-cols-[repeat(auto-fill,minmax(240px,1fr))] gap-3">{Object.entries(t.ease).map(([n, v]) => <EaseDemo key={n} name={n} value={v} />)}</Group>
       </Section>
       <Components />
+      <Screens open={open} />
       <Section id="icons" title="Icons" note={`${Object.keys(used).length} Lucide icons at a stroke width of 2.`}>
         <Group title="Sizes">{(Object.keys(iconSizes) as (keyof typeof iconSizes)[]).map((s) => <Labeled key={s} label={`${s}: ${iconSizes[s][1]} px in ${iconSizes[s][0]} px`}><Icon icon={Search} size={s} /></Labeled>)}</Group>
         <Group className="grid grid-cols-[repeat(auto-fill,minmax(112px,1fr))] gap-2">{Object.keys(used).sort().map((n) => { const G = (Lucide as unknown as Record<string, Lucide.LucideIcon>)[n]!; return <div key={n} className="flex min-w-0 flex-col items-center gap-2 rounded-xl px-1 py-3 hover:bg-hover"><G size={20} /><span className="max-w-full truncate text-2xs text-fg-secondary" title={n}>{n}</span></div> })}</Group>
@@ -197,7 +201,7 @@ function App() {
         <ul className="flex max-w-[72ch] list-disc flex-col gap-2 ps-5 text-base">
           <li>There are no spacing tokens, and no named border-width tokens beyond the 0.5 px hairline.</li>
           <li>The app asks for mention colors named violet-fg, black-fg and gray-fg, but they are not defined. Those mentions fall back to the surrounding text color.</li>
-          <li>Full app screens (sidebar, composer, settings) depend on live app data and are not included as components.</li>
+          <li>Full screens run on the sample data in the app's own code. Voice calls, the terminal and website icons need a real server, so they do not work here.</li>
           <li>The Slack logo is used by the app but left out by request.</li>
           <li>The code is MIT licensed, copyright Leke Dobruna. Keep the LICENSE file with any copy.</li>
           <li>The source says its color, size and motion values were measured from Grok Bot 0.70.2, so treat the overall look as derived, not original.</li>
@@ -219,4 +223,15 @@ function DesktopConnect() {
     </div>
   )
 }
-createRoot(document.getElementById("root")!).render(<Toaster><App /></Toaster>)
+// `?scene=<id>` opens one screen without the bar (used to take the pictures).
+const asked = scenes.find((s) => s.id === new URLSearchParams(location.search).get("scene"))
+function Root() {
+  const [scene, setScene] = useState<Scene | undefined>(asked)
+  if (!scene) return <Toaster><App open={setScene} /></Toaster>
+  return <LiveApp key={scene.id} scene={scene} bar={!asked} onScene={setScene} onExit={() => {
+    history.replaceState(null, "", "#screens")
+    setScene(undefined)
+    setTimeout(() => document.getElementById("screens")?.scrollIntoView(), 50)
+  }} />
+}
+createRoot(document.getElementById("root")!).render(<Root />)

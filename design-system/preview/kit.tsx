@@ -4,7 +4,7 @@ import { type ReactNode, useEffect, useState } from "react"
 import { IconButton } from "../src/index.ts"
 
 export function Page({ title, intro, nav, children }: { title: string; intro: ReactNode; nav: ReadonlyArray<readonly [string, string]>; children: ReactNode }) {
-  const [theme, setTheme] = useState(new URLSearchParams(location.search).get("theme") === "light" ? "light" : "dark")
+  const [theme, setTheme] = useState(new URLSearchParams(location.search).get("theme") === "light" || document.documentElement.dataset.theme === "light" ? "light" : "dark")
   useEffect(() => { document.documentElement.dataset.theme = theme }, [theme])
   return (
     <div className="min-h-screen bg-pane">

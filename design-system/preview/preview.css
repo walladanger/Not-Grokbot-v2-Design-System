@@ -1,5 +1,15 @@
 /* Preview page only. */
 @source "../preview";
+@source "../screens";
 html, body, #root { height: auto; }
+#root { position: static; }
 body { overflow: auto; }
 html { scroll-padding-top: 72px; }
+html[data-theme="dark"] [data-shot="light"], html[data-theme="light"] [data-shot="dark"] { display: none; }
+/* The live app fills the window. */
+html.live-app, html.live-app body, html.live-app #root { height: 100%; }
+html.live-app body { overflow: hidden; }
+[data-live-app] > * { height: 100%; }
+@media (hover: none) and (pointer: coarse) {
+  html.live-app #root { position: fixed; height: var(--ob-vvh, 100dvh); }
+}

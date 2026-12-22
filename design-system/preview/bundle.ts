@@ -4,6 +4,21 @@ import { rm } from "node:fs/promises"
 
 const mime: Record<string, string> = { woff2: "font/woff2", png: "image/png", svg: "image/svg+xml", webp: "image/webp" }
 
+/** The copied app files keep their original imports; this points them at the copies in this folder. */
+const sourcePackages = (root: string): Bun.BunPlugin => ({
+  name: "source-packages",
+  setup(build) {
+    const at: Record<string, string> = {
+      "@openbot/ui": "src/index.ts",
+      "@openbot/client": "screens/source/packages/client/src/index.ts",
+      "@openbot/contracts": "screens/source/packages/contracts/src/index.ts",
+      "@openbot/app-model": "screens/source/packages/app-model/src/index.ts",
+    }
+    build.onResolve({ filter: /^@openbot\// }, (a) => (at[a.path] ? { path: root + at[a.path] } : undefined))
+    build.onResolve({ filter: /^node:fs$/ }, () => ({ path: `${root}screens/demo/fs.ts` }))
+  },
+})
+
 export const bundle = async (o: { entry: string; css: string; out: string; title: string; tmp: string }) => {
   const root = new URL("../", import.meta.url).pathname
   // The app's own stylesheet imports the package by name; point it at this folder's copy instead.
@@ -16,7 +31,7 @@ export const bundle = async (o: { entry: string; css: string; out: string; title
   const res = await Bun.build({
     entrypoints: [o.entry, css],
     outdir: `${o.tmp}/dist`,
-    plugins: [tailwind],
+    plugins: [tailwind, sourcePackages(root)],
     minify: true,
     target: "browser",
     naming: { asset: "[name]-[hash].[ext]" },
@@ -32,7 +47,8 @@ export const bundle = async (o: { entry: string; css: string; out: string; title
     return text
   }
   const js = await inline(await res.outputs.find((x) => x.path.endsWith(".js"))!.text())
-  const style = await inline(await res.outputs.find((x) => x.path.endsWith(".css"))!.text())
+  const sheets = await Promise.all(res.outputs.filter((x) => x.path.endsWith(".css")).map((x) => x.text()))
+  const style = await inline(sheets.join("\n"))
   const html = [
     '<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8">',
     '<meta name="viewport" content="width=device-width, initial-scale=1">',
