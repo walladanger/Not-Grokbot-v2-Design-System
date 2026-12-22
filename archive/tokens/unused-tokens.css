@@ -1,0 +1,57 @@
+/* Tokens defined in packages/ui/src/tokens.css that the app never uses. Lines are verbatim. */
+:root {
+  --ob-luminous:                light-dark(#ffffff,   #f5f5f5);
+  --ob-scrim-heavy:             light-dark(#000000e5, #000000f2);
+  --ob-tertiary:                light-dark(#1c1c1c0f, #f5f5f50a);
+  --ob-icon-quaternary:         light-dark(#1c1c1c52, #f5f5f54d);
+  --ob-icon-official:           light-dark(#1680f3,   #4d9bff);
+  --ob-accent-soft-disabled:    light-dark(#1e86fc10, #1884fc0a);
+  --ob-danger-soft-disabled:    light-dark(#fb2b3e10, #fc2c3e0a);
+  --ob-danger-bright:           light-dark(#fb2b3e,   #fc2c3e);
+  --ob-danger-line-faint:       light-dark(#fb2b3e2b, #fc2c3e26);
+  --ob-success-hover:           light-dark(#0d9655,   #13bb6b);
+  --ob-success-disabled:        light-dark(#10ab612b, #0e9f5a26);
+  --ob-success-soft-hover:      light-dark(#14c16f2b, #14c37026);
+  --ob-success-soft-disabled:   light-dark(#14c16f10, #14c3700a);
+  --ob-success-bright:          light-dark(#14c16f,   #14c370);
+  --ob-success-line-faint:      light-dark(#14c16f2b, #14c37026);
+  --ob-warn-hover:              light-dark(#c2730b,   #ea8c10);
+  --ob-warn-disabled:           light-dark(#da830e2b, #c8770c26);
+  --ob-warn-soft-hover:         light-dark(#f593122b, #f6941226);
+  --ob-warn-soft-disabled:      light-dark(#f5931210, #f694120a);
+  --ob-sh-window-ambient:       light-dark(#1c1c1c8f, #f5f5f500);
+  --ob-sh-window-edge:          light-dark(#1c1c1c1a, #f5f5f500);
+}
+@theme inline {
+  --color-luminous: var(--ob-luminous);
+  --color-scrim-heavy: var(--ob-scrim-heavy);
+  --color-tertiary: var(--ob-tertiary);
+  --color-icon-quaternary: var(--ob-icon-quaternary);
+  --color-icon-official: var(--ob-icon-official);
+  --color-accent-soft-disabled: var(--ob-accent-soft-disabled);
+  --color-danger-soft-disabled: var(--ob-danger-soft-disabled);
+  --color-danger-bright: var(--ob-danger-bright);
+  --color-danger-line-faint: var(--ob-danger-line-faint);
+  --color-success-hover: var(--ob-success-hover);
+  --color-success-disabled: var(--ob-success-disabled);
+  --color-success-soft-hover: var(--ob-success-soft-hover);
+  --color-success-soft-disabled: var(--ob-success-soft-disabled);
+  --color-success-bright: var(--ob-success-bright);
+  --color-success-line-faint: var(--ob-success-line-faint);
+  --color-warn-hover: var(--ob-warn-hover);
+  --color-warn-disabled: var(--ob-warn-disabled);
+  --color-warn-soft-hover: var(--ob-warn-soft-hover);
+  --color-warn-soft-disabled: var(--ob-warn-soft-disabled);
+}
+@theme {
+  --radius-xs: 2px;          /* quote bars */
+  --shadow-window: 0 22px 70px 4px var(--ob-sh-window-ambient), 0 0 0 .5px var(--ob-sh-window-edge);
+  --ease-emphasized: cubic-bezier(.1, .9, .2, 1);
+  --ease-overshoot: cubic-bezier(.34, 1.56, .64, 1);
+  --ease-exit: cubic-bezier(.4, 0, 1, 1);
+  --ease-spring: linear(0, .01588 2%, .05618 4%, .11201 6%, .1768 8%, .2458 10%, .31562 12%, .38392 14%, .44914 16%, .51029 18%, .56683 20%, .61852 22%, .66534 24%, .70743 26%, .74501 28%, .77838 30%, .80788 32%, .83383 34%, .85658 36%, .87645 38%, .89376 40%, .92183 44%, .94282 48%, .95838 52%, .96984 56%, .97823 60%, .98435 64%, .98878 68%, .99198 72%, .99594 80%, .99829 90%, 1 100%);
+  --animate-pop-in: ob-pop-in .34s var(--ease-overshoot) backwards;
+  --animate-dot: ob-dot 1.4s ease-in-out infinite;
+  @keyframes ob-pop-in { from { opacity: 0; transform: scale(.6) } to { opacity: 1; transform: scale(1) } }
+  @keyframes ob-dot { 0%, 60%, 100% { opacity: .35 } 30% { opacity: 1 } }
+}
